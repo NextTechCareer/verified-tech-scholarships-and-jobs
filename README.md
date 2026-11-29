@@ -179,7 +179,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **GIS and Operational Systems Specialist II** | City of Gainesville | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/city-of-gainesville-gis-and-operational-systems-specialist-ii) |
 | **E T Consultant (IT Policy & Compliance)** | World Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-e-t-consultant-it-policy-compliance) |
 | **E T Consultant (Lead Solution Architect – OutSystems Platform)** | World Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-e-t-consultant-lead-solution-architect-outsystems-platform) |
-| **INFORMATION SYSTEMS ASSISTANT, FS5** | United Nations Support Mission in Libya | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-support-mission-in-l-information-systems-assistant-fs5) |
 | **GIS Senior Officer** | Image Analyst | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unops-gis-senior-officer-image-analyst) |
 | **Intern** | Data Science, Information Integrity Unit | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-intern-data-science-information-integrity-unit) |
 | **Associate Professional** | Geospatial Analyst | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/international-renewable-energy-agen-associate-professional-geospatial-analyst) |
@@ -234,6 +233,7 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Free Training and Certifications from Oracle University and OpenAI** | Oracle University | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/free-training-and-certifications-from-oracle-university-and-openai) |
 | **Erasmus Mundus Joint Master Degree DENSYS 2.0** | Université de Lorraine | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/erasmus-mundus-joint-master-degree-densys-2-0-30604450) |
 | **International Master of Science in Soils and Global Change** | IMSOGLO Consortium (Ghent University, BOKU University, University of Göttingen, Aarhus University) | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/international-master-of-science-in-soils-and-global-change-88a86237) |
+| **Erasmus Mundus Master in Theoretical Chemistry and Computational Modelling** | Erasmus Mundus | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/erasmus-mundus-master-in-theoretical-chemistry-and-computational-modelling-e56ec963) |
 
 ### 🌟 Other Featured Opportunities
 
