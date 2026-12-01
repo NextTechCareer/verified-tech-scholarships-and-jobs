@@ -35,18 +35,57 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **AWF Geospatial Leaders Fellowship 2027 Cohort** | African Wildlife Foundation | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/african-wildlife-foundation-awf-geospatial-leaders-fellowship-2027-cohort) |
 | **Asia House Fellowship 2027/2028** | Asia House | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/asia-house-fellowship-2027-2028) |
 | **ITC Excellence Scholarship Programme** | University of Twente | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/university-of-twente-itc-excellence-scholarship-programme) |
-| **Global UGRAD Program Academic Exchange** | Global UGRAD Program | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/global-ugrad-program-academic-exchange) |
-| **Chinese Government Scholarship Program 2027-28** | Higher Education Commission (HEC) / Chinese Scholarship Council | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/chinese-government-scholarship-program-2027-28-27aae640) |
-| **M3EP: Erasmus Mundus Joint Master’s in European Environmental Economics and Policy** | 4EU+ Alliance | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/m3ep-erasmus-mundus-joint-masters-in-european-environmental-economics-and-p-6e3c5784) |
-| **GEM: Erasmus+ MSc in Geo-Information Science and Earth Observation for Environmental Modelling and Management** | GEM Consortium (University of Twente, Lund University, UC Louvain, University of Tartu) | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/gem-erasmus-msc-in-geo-information-science-and-earth-observation-for-enviro-3bfec5f4) |
-| **Erasmus Mundus Joint Master in International Vaccinology** | Leading International Vaccinology Education (LIVE) | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/erasmus-mundus-joint-master-in-international-vaccinology-c562ff4d) |
-| **2027-2028 Fulbright Specialist Program for Indian Institutions** | United States-India Educational Foundation | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/2027-2028-fulbright-specialist-program-for-indian-institutions-e0fd8e87) |
-| **Low-Cost Monitoring of Dynamic River Channels to Improve Flood and Drought Forecasting (PhD)** | Loughborough University | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/low-cost-monitoring-of-dynamic-river-channels-to-improve-flood-and-drought--073847ca) |
 
 ### 💼 Software Engineering & Tech Jobs
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
+| **Senior Platform DevOps Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-platform-devops-engineer-2) |
+| **Reverse Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-reverse-engineer) |
+| **Security Cooperation Manager** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-security-cooperation-manager) |
+| **Joint Staff CDAO Product Manager** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-joint-staff-cdao-product-manager) |
+| **Senior Platform DevOps Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-platform-devops-engineer) |
+| **PMIS Technical Specialist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-pmis-technical-specialist) |
+| **Senior IT Project Manager** | Strategy and Roadmap | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-it-project-manager-strategy-and-roadmap) |
+| **Senior Security Specialist (Cyber Security Lead)** | Mace | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mace-senior-security-specialist-cyber-security-lead) |
+| **Senior Data Engineer** | Mace | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mace-senior-data-engineer) |
+| **Digital Developer (Power BI)** | Mace | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mace-digital-developer-power-bi) |
+| **Economist** | Asian Development Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/asian-development-bank-economist) |
+| **Retirement Benefits Analyst** | Asian Development Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/asian-development-bank-retirement-benefits-analyst) |
+| **Senior Economist** | Asian Development Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/asian-development-bank-senior-economist) |
+| **Cybersecurity Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cybersecurity-engineer-3) |
+| **CNO Developer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cno-developer-2) |
+| **AI/ML Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-ml-engineer-3) |
+| **Applied AI Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-applied-ai-engineer) |
+| **Cyber Security Systems Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cyber-security-systems-engineer) |
+| **AI/ML Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-ml-engineer-2) |
+| **Full Stack Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-full-stack-software-engineer-2) |
+| **Cloud Systems Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cloud-systems-engineer-2) |
+| **CNO Tool Developer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cno-tool-developer) |
+| **AI Governance Lead** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-governance-lead) |
+| **Cyber Threat Operations & Intelligence Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cyber-threat-operations-intelligence-analyst) |
+| **Data Scientist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-data-scientist-2) |
+| **Data Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-data-analyst) |
+| **AI Engineer, Principal** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-engineer-principal) |
+| **Lead Software Solutions Architect** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-lead-software-solutions-architect) |
+| **Cybersecurity Specialist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cybersecurity-specialist) |
+| **Junior Software Developer** | Parsons Corporation | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-corporation-junior-software-developer) |
+| **AI Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-engineer) |
+| **Cyber Threat Intelligence Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cyber-threat-intelligence-analyst) |
+| **AI/ML Automation Engineer/Developer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-ml-automation-engineer-developer) |
+| **Cloud Systems Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cloud-systems-engineer) |
+| **Cyber Systems Specialist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cyber-systems-specialist) |
+| **Cybersecurity Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cybersecurity-engineer-2) |
+| **Full Stack Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-full-stack-software-engineer) |
+| **Cyber Threat Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cyber-threat-analyst) |
+| **AI DevOps Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-devops-engineer) |
+| **AI/ML Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-ml-engineer) |
+| **ABAD Cyber Security Engineer Associate** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-abad-cyber-security-engineer-associate) |
+| **Software Developer Senior/ AI/ML** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-developer-senior-ai-ml) |
+| **Cybersecurity Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cybersecurity-engineer) |
+| **Data Scientist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-data-scientist) |
+| **Frontend Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-frontend-engineer) |
+| **CNO Developer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cno-developer) |
 | **Senior GIS/CAD Technician** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-gis-cad-technician) |
 | **GIS Specialist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-gis-specialist) |
 | **GIS Analyst II** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-gis-analyst-ii-2) |
@@ -54,7 +93,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **GIS Developer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-gis-developer-2) |
 | **GIS Developer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-gis-developer) |
 | **Senior GIS Manager** | Mace | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mace-senior-gis-manager) |
-| **Project Manager GIS Asset Transfer** | Mace | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mace-project-manager-gis-asset-transfer) |
 | **Environmental GIS and Data Manager** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-environmental-gis-and-data-manager) |
 | **GIS Configuration Engineer** | Rail and Transit | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-gis-configuration-engineer-rail-and-transit) |
 | **AEGIS Based Defense Systems Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-aegis-based-defense-systems-analyst) |
@@ -107,15 +145,12 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **PhD position Data-Driven Distribution Systems Planning with District Heating** | Delft University of Technology | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/delft-university-of-technology-phd-position-data-driven-distribution-systems-planning-with-distr) |
 | **PhD Position in AI for Software Reuse and Agentic Development** | Delft University of Technology (TU Delft) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/delft-university-of-technology-tu-d-phd-position-in-ai-for-software-reuse-and-agentic-development) |
 | **Postdoc Researcher Design Theory for Linking Data Platforms in Healthcare and Agri-Food** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-researcher-design-theory-for-linking-data-platforms-in-he) |
-| **Postdoc User Acceptance of Automated Buses** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-user-acceptance-of-automated-buses) |
 | **Information Resources Manager** | European Commission | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-commission-information-resources-manager) |
 | **AI Engineer (OSI-SIS-TS-2026-178-GRAP)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-ai-engineer-osi-sis-ts-2026-178-grap) |
 | **IT Developer Service Management platform (OSI-SMS-2026-181-GRAP)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-it-developer-service-management-platform-osi-sms-2026-181-grap) |
 | **Database Software Engineer (BE-CSS-IDE-2026-260-GRAE)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-database-software-engineer-be-css-ide-2026-260-grae) |
 | **Lead Full-Stack Software Engineer (Glance Project)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-lead-full-stack-software-engineer-glance-project) |
 | **INFORMATION SYSTEMS ASSISTANT, G5** | United Nations | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-systems-assistant-g5) |
-| **Data Analyst** | United Nations Human Settlements Programme | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-human-settlements-pr-data-analyst) |
-| **ICT Development Individual Contractor** | United Nations Economic and Social Commission for Asia and the Pacific (ESCAP) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-economic-and-social--ict-development-individual-contractor) |
 | **Postdoc Researcher in Subsurface Imaging and Scanning Electron Microscopy** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-researcher-in-subsurface-imaging-and-scanning-electron-mi) |
 | **Embedded Software Engineer** | Quantum Networks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-qutech-embedded-software-engineer-quantum-networks) |
 | **Security Incident Response Engineer** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-security-incident-response-engineer) |
@@ -187,7 +222,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **GIS and Operational Systems Specialist II** | City of Gainesville | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/city-of-gainesville-gis-and-operational-systems-specialist-ii) |
 | **E T Consultant (IT Policy & Compliance)** | World Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-e-t-consultant-it-policy-compliance) |
 | **E T Consultant (Lead Solution Architect – OutSystems Platform)** | World Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-e-t-consultant-lead-solution-architect-outsystems-platform) |
-| **Intern** | Data Science, Information Integrity Unit | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-intern-data-science-information-integrity-unit) |
 | **Associate Professional** | Geospatial Analyst | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/international-renewable-energy-agen-associate-professional-geospatial-analyst) |
 | **INFORMATION SYSTEMS ASSISTANT, FS5** | United Nations Assistance Mission in Afghanistan | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-assistance-mission-i-information-systems-assistant-fs5) |
 | **ICT Analyst** | Cloud Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-development-programm-ict-analyst-cloud-services) |
@@ -195,45 +229,12 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **System Integration Analyst (7+ years Azure Logic Apps/ Oracle EBS/Fusion)** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-system-integration-analyst-7-years-azure-logic-apps-oracle-ebs-fu) |
 | **Administrative Data Management and Integrated Database Systems Specialist** | Asian Development Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/asian-development-bank-administrative-data-management-and-integrated-database-systems-sp) |
 | **Director AI/ML Engineering** | Optum | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/optum-director-ai-ml-engineering) |
-| **INFORMATION MANAGEMENT OFFICER, P3** | United Nations Office of the High Commissioner for Human Rights | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-office-of-the-high-c-information-management-officer-p3) |
-| **CONSULTANCY: Website Developer** | SSA-2026-IPCC -1 | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/intergovernmental-panel-on-climate--consultancy-website-developer-ssa-2026-ipcc-1) |
-| **Information Technology (IT) Manager, P3** | International Seabed Authority | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/international-seabed-authority-information-technology-it-manager-p3) |
-| **Consultant** | Digital and AI Safety for Women Entrepreneurs | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/economic-and-social-commission-for--consultant-digital-and-ai-safety-for-women-entrepreneurs) |
-| **Data Analysis Assistant, G6** | United Nations | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-data-analysis-assistant-g6) |
-| **TELECOMMUNICATIONS OFFICER, P4** | United Nations | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-telecommunications-officer-p4) |
-| **Nuclear Engineer (PRIS)(P4)** | International Atomic Energy Agency (IAEA) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/international-atomic-energy-agency--nuclear-engineer-pris-p4) |
-| **Technical Account Manager (TAM) Mail Products and Services, SP7** | Universal Postal Union | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/universal-postal-union-technical-account-manager-tam-mail-products-and-services-sp7) |
-| **TELECOMMUNICATIONS TECHNICIAN, FS5** | United Nations Truce Supervision Organisation | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-truce-supervision-or-telecommunications-technician-fs5) |
-| **Mobile Engineer Specialist** | Android | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-food-programme-mobile-engineer-specialist-android) |
-| **Software Application Developer** | United Nations Environment Programme | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-environment-programm-software-application-developer) |
-| **Associate Environment Officer, Market-Based Measures, P2** | International Civil Aviation Organization | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/international-civil-aviation-organi-associate-environment-officer-market-based-measures-p2) |
-| **Chief, Data, Digital & Innovation, P5** | United Nations Development Coordination Office | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-development-coordina-chief-data-digital-innovation-p5) |
-| **Data Specialist, P3** | United Nations | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-data-specialist-p3) |
-| **E T Consultant (Associate Solutions Engineer)** | World Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-e-t-consultant-associate-solutions-engineer) |
-| **Data Specialist, Data Analysis, P3** | United Nations Department of Safety and Security | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-department-of-safety-data-specialist-data-analysis-p3) |
-| **DATA SPECIALIST, NOC** | United Nations | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-data-specialist-noc) |
-| **E T Consultant** | World Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-e-t-consultant) |
-| **Consultant Geoinformationssysteme (GIS) (m/w/x)** | VertiGIS GmbH | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/vertigis-gmbh-consultant-geoinformationssysteme-gis-m-w-x) |
-| **Manager of GIS** | City of Spruce Grove | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/city-of-spruce-grove-manager-of-gis) |
-| **Sr. C++ Software Development Engineer** | ArcGIS Pro 3D Analysis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-sr-c-software-development-engineer-arcgis-pro-3d-analysis) |
-| **DevOps Engineer I** | ArcGIS Enterprise | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-devops-engineer-i-arcgis-enterprise) |
-| **Doktoranden / Postdoktoranden in Geospatial Big Data and Artificial Intelligence** | Technische Universität München (TUM) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/technische-universit-t-m-nchen-tum-doktoranden-postdoktoranden-in-geospatial-big-data-and-artificial) |
-| **Wissenschaftliche:r Mitarbeiter:in Ingenieurgeodäsie (3D-Erfassung & LiDAR)** | ETH Zürich | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/eth-z-rich-wissenschaftliche-r-mitarbeiter-in-ingenieurgeod-sie-3d-erfassung) |
-| **Project Assistant (MIS and Database Coordination)** | UN-Habitat | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/un-habitat-project-assistant-mis-and-database-coordination) |
-| **Research Associate for NISAR** | The University of Texas at Dallas | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/the-university-of-texas-at-dallas-research-associate-for-nisar) |
-| **Graduate assistant in Computer Engineering** | King Fahd University of Petroleum & Minerals | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/graduate-assistant-in-computer-engineering-58d1fbf1) |
-| **Assistant/Associate/Full Professor – Computer Engineering** | King Fahd University of Petroleum & Minerals | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/assistant-associate-full-professor-computer-engineering-42711ad1) |
-| **Graduate Assistant in Industrial & Systems Engineering** | King Fahd University of Petroleum & Minerals | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/graduate-assistant-in-industrial-systems-engineering-edfb0dd4) |
-| **Graduate Assistant in Information Systems and Operations Management** | King Fahd University of Petroleum & Minerals | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/graduate-assistant-in-information-systems-and-operations-management-0e811b47) |
 
 ### 📜 Free Tech Trainings & Certification Vouchers
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
 | **EduServ25 (2027) GeoInformation E-Learning Courses** | EuroSDR | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/eurosdr-eduserv25-2027-geoinformation-e-learning-courses) |
-| **Free Training and Certifications from Oracle University and OpenAI** | Oracle University | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/free-training-and-certifications-from-oracle-university-and-openai) |
-| **Erasmus Mundus Joint Master Degree DENSYS 2.0** | Université de Lorraine | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/erasmus-mundus-joint-master-degree-densys-2-0-30604450) |
-| **International Master of Science in Soils and Global Change** | IMSOGLO Consortium (Ghent University, BOKU University, University of Göttingen, Aarhus University) | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/international-master-of-science-in-soils-and-global-change-88a86237) |
 
 ### 🌟 Other Featured Opportunities
 
@@ -242,7 +243,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **PhD Positions Wireless Comms, Computer Networks, Satellite Systems and Cybersecurity** | RESILIOUS / TU Delft | PhD | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/resilious-tu-delft-phd-positions-wireless-comms-computer-networks-satellite-systems) |
 | **PhD position: Visualization and comparison of pangenomes** | Wageningen University & Research | PhD | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/wageningen-university-research-phd-position-visualization-and-comparison-of-pangenomes) |
 | **EarthMENA 2027 Conference** | IEREK | Conference | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/ierek-earthmena-2027-conference) |
-| **18th Joint Urban Remote Sensing Event – JURSE 2027** | Joint Urban Remote Sensing Event (JURSE) | Conference | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/18th-joint-urban-remote-sensing-event-jurse-2027) |
 
 <!-- OPPORTUNITIES:END -->
 
