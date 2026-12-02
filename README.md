@@ -43,6 +43,7 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **2027-2028 Fulbright Specialist Program for Indian Institutions** | United States-India Educational Foundation | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/2027-2028-fulbright-specialist-program-for-indian-institutions-e0fd8e87) |
 | **European Master in Animal Biodiversity and Genomics (EMABG)** | Erasmus Mundus Joint Master | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-master-in-animal-biodiversity-and-genomics-emabg-0c3f419b) |
 | **Erasmus Mundus Joint Master in Environmental Contamination and Toxicology + ONE HEALTH** | ECT+ Consortium | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/erasmus-mundus-joint-master-in-environmental-contamination-and-toxicology-o-ab24bcd1) |
+| **InterMaths** | Interdisciplinary Mathematics Erasmus Mundus Joint Master | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/intermaths-interdisciplinary-mathematics-erasmus-mundus-joint-master-deaee2f2) |
 
 ### 💼 Software Engineering & Tech Jobs
 
@@ -162,7 +163,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Education Development Officer City As a Laboratory Project** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-education-development-officer-city-as-a-laboratory-project) |
 | **PhD Position on Drone-to-Drone Interaction** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-position-on-drone-to-drone-interaction) |
 | **Postdoc in hyperspectral satellite sensor harmonisation in space and time** | Wageningen University & Research | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/wageningen-university-research-postdoc-in-hyperspectral-satellite-sensor-harmonisation-in-space) |
-| **Postdoc AI-Driven Allergen Early Warning Systems for Novel Foods** | Wageningen University & Research | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/wageningen-university-research-postdoc-ai-driven-allergen-early-warning-systems-for-novel-foods) |
 | **Backup & Restore Engineer** | Wageningen University & Research | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/wageningen-university-research-backup-restore-engineer) |
 | **AI Platform Engineer** | Wageningen University & Research (WUR) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/wageningen-university-research-wur-ai-platform-engineer) |
 | **Product Lead, TravelPay** | LATAM | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/clara-product-lead-travelpay-latam) |
