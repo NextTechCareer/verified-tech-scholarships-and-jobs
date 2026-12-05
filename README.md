@@ -28,35 +28,78 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
+| **SIDS Master’s Scholarship** | Commonwealth Scholarship Commission | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/commonwealth-scholarship-commission-sids-masters-scholarship) |
+| **Cambridge Digital Minds Fellowship 2027** | Cambridge Digital Minds | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cambridge-digital-minds-fellowship-2027) |
+| **PhD Program 2027** | Institute of Science and Technology Austria (ISTA) | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/institute-of-science-and-technology-phd-program-2027) |
+| **Post-graduate study on Nano-Satellite Technologies (PNST) Fellowship** | United Nations Office for Outer Space Affairs (UNOOSA) and Kyushu Institute of Technology (Kyutech) | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-office-for-outer-spa-post-graduate-study-on-nano-satellite-technologies-pnst-fellowshi) |
 | **Postdoc Combinatorics** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-combinatorics) |
-| **PhD Position Sensing Viscosity with Ultrasound** | TU Delft | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-position-sensing-viscosity-with-ultrasound) |
-| **PhD Position Understanding Incentives for Software Reuse** | TU Delft | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-position-understanding-incentives-for-software-reuse) |
-| **Postdoc Reinforcement Learning from Human Feedback Applied to Mobility System Design** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-reinforcement-learning-from-human-feedback-applied-to-mob) |
-| **PhD position Data-Driven Distribution Systems Planning with District Heating** | Delft University of Technology | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/delft-university-of-technology-phd-position-data-driven-distribution-systems-planning-with-distr) |
-| **PhD Position in AI for Software Reuse and Agentic Development** | Delft University of Technology (TU Delft) | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/delft-university-of-technology-tu-d-phd-position-in-ai-for-software-reuse-and-agentic-development) |
-| **Postdoc Researcher Design Theory for Linking Data Platforms in Healthcare and Agri-Food** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-researcher-design-theory-for-linking-data-platforms-in-he) |
-| **Postdoc Fellowships European Synthetic Cell Initiative (SynCell-nExUs programme)** | Max Planck Society | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/max-planck-society-postdoc-fellowships-european-synthetic-cell-initiative-syncell-ne) |
-| **Superconducting Magnet Engineer (TE-MSC-LMF-2026-179-GRAP)** | CERN | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-superconducting-magnet-engineer-te-msc-lmf-2026-179-grap) |
-| **Postdoc Researcher in Subsurface Imaging and Scanning Electron Microscopy** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-researcher-in-subsurface-imaging-and-scanning-electron-mi) |
-| **PhD Positions in Tactile Flight** | Autonomous Drone Navigation Through Touch | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-positions-in-tactile-flight-autonomous-drone-navigation-throu) |
-| **Postdoc Hydrogen Induced Degradation and Continued Airworthiness for Hydrogen Powered Aircraft** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-hydrogen-induced-degradation-and-continued-airworthiness) |
-| **PhD Position: Projection System for TE Imaging in Scanning Electron Microscope (SEM)** | TU Delft | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-position-projection-system-for-te-imaging-in-scanning-electro) |
-| **Postdoc Machine Learning for Analysis of Multimodal Catalysis Data** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-machine-learning-for-analysis-of-multimodal-catalysis-dat) |
-| **PhD position Participatory Data Governance for a Just Energy Transition** | Delft University of Technology (TU Delft) | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/delft-university-of-technology-tu-d-phd-position-participatory-data-governance-for-a-just-energy-tran) |
-| **PhD Position Operations Management** | TU Delft | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-position-operations-management) |
-| **PhD Position Numerical Analysis** | TU Delft | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-position-numerical-analysis) |
-| **PhD Positions on Silicon-Carbide Quantum Networks** | TU Delft / QuTech | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-qutech-phd-positions-on-silicon-carbide-quantum-networks) |
-| **Postdoc in hyperspectral satellite sensor harmonisation in space and time** | Wageningen University & Research | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/wageningen-university-research-postdoc-in-hyperspectral-satellite-sensor-harmonisation-in-space) |
-| **PhD: Worldwide Forest Carbon Uptake Under Climate Change and Disturbance** | Wageningen University & Research | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/wageningen-university-research-phd-worldwide-forest-carbon-uptake-under-climate-change-and-distu) |
-| **ANSO-CAS-TWAS/UNESCO PhD Scholarship** | Chinese Academy of Sciences | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/chinese-academy-of-sciences-anso-cas-twas-unesco-phd-scholarship) |
 
 ### 💼 Software Engineering & Tech Jobs
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
+| **Applied Physicist** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-applied-physicist) |
+| **Software Engineer for Superconducting Magnets** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-software-engineer-for-superconducting-magnets) |
+| **Applied Physicist for Trigger and Online Data Processing** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-applied-physicist-for-trigger-and-online-data-processing) |
+| **Applied Physicist** | ATLAS Tier-0 Operations and Coordination | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-applied-physicist-atlas-tier-0-operations-and-coordination) |
+| **Particle Detector Production Physicist** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-particle-detector-production-physicist) |
+| **Computing Engineer for DAQ** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-computing-engineer-for-daq) |
+| **ICT Assistant** | OSCE Programme Office in Dushanbe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/osce-programme-office-in-dushanbe-ict-assistant) |
+| **Data Specialist** | United Nations | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-data-specialist) |
+| **National Consultant – STEPS Survey Data Analyst** | World Health Organization (WHO) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-health-organization-who-national-consultant-steps-survey-data-analyst) |
+| **Defensive Cyber Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-defensive-cyber-analyst) |
+| **IT Engineering Systems Integrator** | Vaxcom Services LLC (a Parsons company) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/vaxcom-services-llc-a-parsons-compa-it-engineering-systems-integrator) |
+| **Intelligence Specialist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-intelligence-specialist-2) |
+| **Missile Defense System Architecture Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-missile-defense-system-architecture-analyst) |
+| **ServiceNow Developer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-servicenow-developer) |
+| **Principal Safety and Cyber Software / Programmable Element (PE) Consultant** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-principal-safety-and-cyber-software-programmable-element-pe-consu) |
+| **Laboratory Technician** | Scientific Research | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-commission-laboratory-technician-scientific-research) |
+| **Trainee** | Prudential Regulation and Supervisory Policy | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-banking-authority-trainee-prudential-regulation-and-supervisory-policy) |
+| **Project Officer Airworthiness** | European Defence Agency | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-defence-agency-project-officer-airworthiness) |
+| **Insider Threat Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-insider-threat-analyst) |
+| **Technical Writer (Data and Digital Documentation)** | UNICEF | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unicef-technical-writer-data-and-digital-documentation) |
+| **AI and Data Innovation Specialist** | UNICEF Malaysia | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unicef-malaysia-ai-and-data-innovation-specialist) |
+| **IT Specialist** | OHCHR | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/ohchr-it-specialist) |
+| **Deployable Geospatial Volunteer** | MapAction | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mapaction-deployable-geospatial-volunteer) |
+| **Administrative Records Specialist** | PulseMediaNL | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pulsemedianl-administrative-records-specialist) |
+| **Senior Manager – Hospitality Digital Systems & Data** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-manager-hospitality-digital-systems-data) |
+| **Senior Bioinformatics Analyst/Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-bioinformatics-analyst-engineer) |
+| **Mission Support Officer** | Vaxcom Services LLC (a Parsons company) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/vaxcom-services-llc-a-parsons-compa-mission-support-officer) |
+| **Intrusion Analysis Technical Lead** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-intrusion-analysis-technical-lead) |
+| **Site Reliability Engineer (SRE), Senior** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-site-reliability-engineer-sre-senior) |
+| **Sr. All-Source Intelligence Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-sr-all-source-intelligence-analyst) |
+| **Systems Administrator** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-systems-administrator-5) |
+| **Systems Engineer/Administrator** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-systems-engineer-administrator) |
+| **Systems Administrator** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-systems-administrator-4) |
+| **Signal Intelligence (SIGINT) Target Digital Network Analyst (TDNA)** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-signal-intelligence-sigint-target-digital-network-analyst-tdna) |
+| **Systems Security Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-systems-security-engineer) |
+| **Technical Lead** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-technical-lead) |
+| **Senior PMIS Specialist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-pmis-specialist) |
+| **Wing Information Security Support** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-wing-information-security-support) |
+| **Vulnerability Researcher / Penetration Tester** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-vulnerability-researcher-penetration-tester) |
+| **Systems Administrator** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-systems-administrator-3) |
+| **Senior Technical Operations Advisor** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-technical-operations-advisor) |
+| **Systems Administrator** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-systems-administrator-2) |
+| **Vulnerability Disclosure Analyst** | Senior | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-vulnerability-disclosure-analyst-senior) |
+| **Software Test Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-test-engineer) |
+| **Systems Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-systems-analyst) |
+| **Systems Administrator** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-systems-administrator) |
+| **Sr. Security Control Assessor** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-sr-security-control-assessor) |
+| **Technical Specialist – Rail Systems, Systems Integration and GoA4 Operation** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-technical-specialist-rail-systems-systems-integration-and-goa4-op) |
+| **Professional Services Consultant** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-professional-services-consultant) |
+| **PMIS Specialist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-pmis-specialist) |
+| **Senior Missile Defense System Architecture Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-missile-defense-system-architecture-analyst) |
+| **PMIS / IT Admin Support** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-pmis-it-admin-support) |
+| **Senior AFSIM Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-afsim-engineer) |
+| **Security Cooperation Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-security-cooperation-analyst) |
+| **Principal Innovation Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-principal-innovation-engineer) |
+| **Senior ICT Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-ict-engineer) |
+| **Operations Systems Analyst – Electronic Warfare** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-operations-systems-analyst-electronic-warfare) |
+| **Security Control Assessor** | TS/SCI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-security-control-assessor-ts-sci) |
+| **Release Train Engineer CDAO** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-release-train-engineer-cdao) |
+| **Project Data Manager** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-project-data-manager) |
 | **Data Analyst** | World Food Programme | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-food-programme-data-analyst) |
 | **Associate Platform Engineer** | World Bank Group | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-group-associate-platform-engineer) |
-| **IT Analyst** | UNDP | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/undp-it-analyst) |
 | **Director, Air Transport Bureau** | International Civil Aviation Organization | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/international-civil-aviation-organi-director-air-transport-bureau) |
 | **Software Developer** | INTERPOL | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/interpol-software-developer) |
 | **Information Management Officer** | United Nations Office for the Coordination of Humanitarian Affairs (OCHA) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-office-for-the-coord-information-management-officer) |
@@ -190,59 +233,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Senior Cloud Engineer** | TS/SCI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-cloud-engineer-ts-sci) |
 | **Senior Software Developer** | TS/SCI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-corporation-senior-software-developer-ts-sci) |
 | **Senior Data Scientist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-data-scientist) |
-| **Senior Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-software-engineer-2) |
-| **Software Engineer Co-Op** | TS/SCI | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-engineer-co-op-ts-sci) |
-| **Senior Software Developer (Low Code/ No Code)** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-software-developer-low-code-no-code) |
-| **Program Manager- Cyber Forensics** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-program-manager-cyber-forensics) |
-| **Senior Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-software-engineer) |
-| **Senior Cloud Engineer / Software Developer** | TS/SCI w/ Poly | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-corporation-senior-cloud-engineer-software-developer-ts-sci-w-poly) |
-| **Senior Software Reverse Engineer** | Secret | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-software-reverse-engineer-secret) |
-| **Software Developer** | TS/SCI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-corporation-software-developer-ts-sci) |
-| **Senior Software Developer (Metric/Telemetry)** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-software-developer-metric-telemetry) |
-| **Software Engineer for Tactical Power** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-engineer-for-tactical-power) |
-| **Software Developer I** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-developer-i) |
-| **Software Cyber ISSE (GitLab & RMF Focus)** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-cyber-isse-gitlab-rmf-focus) |
-| **Software Developer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-developer) |
-| **University Professorship in Spatial Planning and Regional Development** | Leibniz University Hannover | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/leibniz-university-hannover-university-professorship-in-spatial-planning-and-regional-develop) |
-| **Senior Financial Sector Specialist** | Asian Development Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/asian-development-bank-senior-financial-sector-specialist) |
-| **Geospatial AI and Vulnerability Analytics Specialist (CST II)** | World Food Programme | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-food-programme-geospatial-ai-and-vulnerability-analytics-specialist-cst-ii) |
-| **Lead Automation Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-lead-automation-engineer) |
-| **Fullstack Developer & DevOps Engineer** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-fullstack-developer-devops-engineer) |
-| **Information Resources Manager** | European Commission | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-commission-information-resources-manager) |
-| **AI Engineer (OSI-SIS-TS-2026-178-GRAP)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-ai-engineer-osi-sis-ts-2026-178-grap) |
-| **IT Developer Service Management platform (OSI-SMS-2026-181-GRAP)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-it-developer-service-management-platform-osi-sms-2026-181-grap) |
-| **Database Software Engineer (BE-CSS-IDE-2026-260-GRAE)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-database-software-engineer-be-css-ide-2026-260-grae) |
-| **Lead Full-Stack Software Engineer (Glance Project)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-lead-full-stack-software-engineer-glance-project) |
-| **Embedded Software Engineer** | Quantum Networks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-qutech-embedded-software-engineer-quantum-networks) |
-| **Security Incident Response Engineer** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-security-incident-response-engineer) |
-| **ICT Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-ict-engineer-2) |
-| **ICT Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-ict-engineer) |
-| **SCM Engineer** | IT procurement | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/linxon-scm-engineer-it-procurement) |
-| **Database administrator** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-database-administrator-2) |
-| **Database administrator** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-database-administrator) |
-| **Senior Linux Infrastructure Operations Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-senior-linux-infrastructure-operations-engineer) |
-| **Application Security Lead** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-application-security-lead) |
-| **Projectmanager Urban Energy Institute** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-projectmanager-urban-energy-institute) |
-| **Senior Software Engineer** | Device-Aware Memory Test (POPCORN) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-senior-software-engineer-device-aware-memory-test-popcorn) |
-| **Education Development Officer City As a Laboratory Project** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-education-development-officer-city-as-a-laboratory-project) |
-| **AI Platform Engineer** | Wageningen University & Research | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/wageningen-university-research-ai-platform-engineer) |
-| **Backup & Restore Engineer** | Wageningen University & Research | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/wageningen-university-research-backup-restore-engineer) |
-| **AI Platform Engineer** | Wageningen University & Research (WUR) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/wageningen-university-research-wur-ai-platform-engineer) |
-| **Strategic Finance Expert** | Clara | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/clara-strategic-finance-expert-2) |
-| **Product Lead, TravelPay** | LATAM | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/clara-product-lead-travelpay-latam) |
-| **Fraud Strategist Expert** | Clara | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/clara-fraud-strategist-expert-2) |
-
-### 📜 Free Tech Trainings & Certification Vouchers
-
-| Opportunity | Organization | Type | Apply Link |
-| :--- | :--- | :--- | :--- |
-| **EduServ25 (2027) GeoInformation E-Learning Courses** | EuroSDR | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/eurosdr-eduserv25-2027-geoinformation-e-learning-courses) |
-
-### 🌟 Other Featured Opportunities
-
-| Opportunity | Organization | Type | Apply Link |
-| :--- | :--- | :--- | :--- |
-| **PhD Positions Wireless Comms, Computer Networks, Satellite Systems and Cybersecurity** | RESILIOUS / TU Delft | PhD | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/resilious-tu-delft-phd-positions-wireless-comms-computer-networks-satellite-systems) |
 
 <!-- OPPORTUNITIES:END -->
 
