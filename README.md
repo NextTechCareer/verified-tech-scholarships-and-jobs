@@ -28,16 +28,75 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
+| **PhD Position Microstructure Formation during Hydrogen-based Direct Reduction of Iron Oxides** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-position-microstructure-formation-during-hydrogen-based-direc) |
 | **SIDS Master’s Scholarship** | Commonwealth Scholarship Commission | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/commonwealth-scholarship-commission-sids-masters-scholarship) |
 | **Cambridge Digital Minds Fellowship 2027** | Cambridge Digital Minds | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cambridge-digital-minds-fellowship-2027) |
 | **PhD Program 2027** | Institute of Science and Technology Austria (ISTA) | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/institute-of-science-and-technology-phd-program-2027) |
 | **Post-graduate study on Nano-Satellite Technologies (PNST) Fellowship** | United Nations Office for Outer Space Affairs (UNOOSA) and Kyushu Institute of Technology (Kyutech) | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-office-for-outer-spa-post-graduate-study-on-nano-satellite-technologies-pnst-fellowshi) |
-| **Postdoc Combinatorics** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-combinatorics) |
 
 ### 💼 Software Engineering & Tech Jobs
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
+| **Integrity & Compliance Analyst** | Linxon | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/linxon-integrity-compliance-analyst) |
+| **Senior Process Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-senior-process-engineer) |
+| **Sr Principal Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-sr-principal-engineer) |
+| **HR Systems Analyst (SAP SuccessFactors)** | Linxon | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/linxon-hr-systems-analyst-sap-successfactors) |
+| **Senior Design Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-senior-design-engineer) |
+| **Process Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-process-engineer) |
+| **Principal Engineer** | Process | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-principal-engineer-process) |
+| **Lead Engineer** | Protection & Control | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-lead-engineer-protection-control) |
+| **Senior Manager** | Project Information Management Systems (PIMS) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-senior-manager-project-information-management-systems-pims) |
+| **Digital Transformation and AI Manager** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-digital-transformation-and-ai-manager) |
+| **Senior Project Controls Manager** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-senior-project-controls-manager) |
+| **Senior Manager** | Transport Planning | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-senior-manager-transport-planning) |
+| **Senior Design Manager AV / ICT / Security** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-senior-design-manager-av-ict-security) |
+| **Senior Logistics Project Coordinator** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-logistics-project-coordinator) |
+| **Enterprise Architect** | GIS | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-enterprise-architect-gis) |
+| **Data Management / Analytics Expert** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-data-management-analytics-expert) |
+| **CSfC Principal SME & Lead Systems Architect** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-csfc-principal-sme-lead-systems-architect) |
+| **CNO Developer (Baseband)** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cno-developer-baseband) |
+| **GIS Technical Lead** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-gis-technical-lead) |
+| **Senior IT/OT/Cyber Security Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-it-ot-cyber-security-engineer) |
+| **Senior Systems Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-systems-engineer) |
+| **Support Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-support-analyst) |
+| **Firmware-Savvy CNO Developer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-firmware-savvy-cno-developer) |
+| **Senior GIS Specialist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-gis-specialist) |
+| **GIS Integration Lead** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-gis-integration-lead) |
+| **C++ Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-c-software-engineer) |
+| **Test and Evaluation Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-test-and-evaluation-engineer) |
+| **Senior Operations Assistant** | Asian Development Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/asian-development-bank-senior-operations-assistant) |
+| **Associate Economics Officer** | Asian Development Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/asian-development-bank-associate-economics-officer) |
+| **Statistician** | Asian Development Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/asian-development-bank-statistician) |
+| **Technisch & Facilitair Medewerker Innovatiecentrum** | SAM XL (TU Delft) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/sam-xl-tu-delft-technisch-facilitair-medewerker-innovatiecentrum) |
+| **Postdoc Anode-Free Sodium-Ion Batteries with Sustainable Electrolytes** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-anode-free-sodium-ion-batteries-with-sustainable-electrol) |
+| **PhD Position on Safe Experience-Based Learning for Autonomous Drone Flight Control** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-position-on-safe-experience-based-learning-for-autonomous-dro) |
+| **Consultant For The Development Of e-Participation Policy in Yemen** | United Nations Economic and Social Commission for Western Asia (UN-ESCWA) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-economic-and-social--consultant-for-the-development-of-e-participation-policy-in-yemen) |
+| **Chief, Geospatial, Information and Telecommunications Technologies** | United Nations Global Service Centre | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-global-service-centr-chief-geospatial-information-and-telecommunications-technologies) |
+| **Telecommunications Assistant** | United Nations Interim Security Force for Abyei | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-interim-security-for-telecommunications-assistant) |
+| **Telecommunications Officer** | United Nations Global Service Centre | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-global-service-centr-telecommunications-officer) |
+| **Frontend Software Developer Consultant** | International Organization for Migration (IOM) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/international-organization-for-migr-frontend-software-developer-consultant) |
+| **Consultant For The Development of Digital Inclusion Policy in Yemen** | United Nations Economic and Social Commission for Western Asia (ESCWA) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-economic-and-social--consultant-for-the-development-of-digital-inclusion-policy-in-yem) |
+| **National Consultant: Server and Database Administrator for the Education Management Information System** | UNESCO | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unesco-national-consultant-server-and-database-administrator-for-the-edu) |
+| **Software Development Senior Officer (Full Stack)** | UNOPS | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unops-software-development-senior-officer-full-stack) |
+| **Data Analyst** | AF_COD Democratic Republic of Congo | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/af-cod-democratic-republic-of-congo-data-analyst) |
+| **Information Systems Officer** | United Nations Joint Staff Pension Fund | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-joint-staff-pension--information-systems-officer) |
+| **Lead Solution Architect – OutSystems Platform** | World Bank | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-lead-solution-architect-outsystems-platform) |
+| **Supply Assistant** | United Nations Interim Security Force for Abyei (UNISFA) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-interim-security-for-supply-assistant) |
+| **National Consultant: Software Engineer** | UNESCO | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unesco-national-consultant-software-engineer) |
+| **Fire Remote Sensing Specialist** | Food and Agriculture Organization of the United Nations (FAO) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/food-and-agriculture-organization-o-fire-remote-sensing-specialist) |
+| **Support and Applications Administrator** | Universal Postal Union | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/universal-postal-union-support-and-applications-administrator) |
+| **ICT Analyst** | UAS | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unops-ict-analyst-uas) |
+| **Remote Sensing and GIS Specialist** | Food and Agriculture Organization of the United Nations (FAO) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/food-and-agriculture-organization-o-remote-sensing-and-gis-specialist) |
+| **Data Engineer, Rio de Janeiro Mayors Challenge** | UNDP | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/undp-data-engineer-rio-de-janeiro-mayors-challenge) |
+| **Development of Data Governance Policy in Yemen** | UN-ESCWA | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/un-escwa-development-of-data-governance-policy-in-yemen) |
+| **Gender Data Analyst** | UN Women | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/un-women-gender-data-analyst) |
+| **API Developer** | United Nations Office of Information and Communications Technology | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-office-of-informatio-api-developer) |
+| **Backend Software Developer Consultant** | International Organization for Migration (IOM) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/international-organization-for-migr-backend-software-developer-consultant) |
+| **UI Developer** | United Nations | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-ui-developer) |
+| **Information Systems Assistant** | United Nations Interim Security Force for Abyei (UNISFA) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-interim-security-for-information-systems-assistant-2) |
+| **Life Support Individual Contractor** | United Nations Verification Mission in Colombia | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-verification-mission-life-support-individual-contractor) |
+| **Assistant or Associate Professorial Research Fellow in Urban Data Science and Geospatial Analytics** | London School of Economics and Political Science (LSE) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/london-school-of-economics-and-poli-assistant-or-associate-professorial-research-fellow-in-urban-data) |
 | **Applied Physicist** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-applied-physicist) |
 | **Software Engineer for Superconducting Magnets** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-software-engineer-for-superconducting-magnets) |
 | **Applied Physicist for Trigger and Online Data Processing** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-applied-physicist-for-trigger-and-online-data-processing) |
@@ -103,9 +162,7 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Director, Air Transport Bureau** | International Civil Aviation Organization | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/international-civil-aviation-organi-director-air-transport-bureau) |
 | **Software Developer** | INTERPOL | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/interpol-software-developer) |
 | **Information Management Officer** | United Nations Office for the Coordination of Humanitarian Affairs (OCHA) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-office-for-the-coord-information-management-officer) |
-| **Consultant** | TINA Database | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-economic-and-social--consultant-tina-database) |
 | **Information Technology Services Consultant** | United Nations Environment Programme | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-environment-programm-information-technology-services-consultant) |
-| **Information Systems Assistant** | United Nations Interim Security Force for Abyei | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-interim-security-for-information-systems-assistant) |
 | **Digital Systems Developer and Support Consultant (SFIS)** | World Food Programme | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-food-programme-digital-systems-developer-and-support-consultant-sfis) |
 | **Expert Software Engineer** | INTERPOL | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/interpol-expert-software-engineer) |
 | **Principal Technology Architect** | Enterprise Data Architect Hands-On GenAI & Agentic Systems | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/infosys-principal-technology-architect-enterprise-data-architect-hands-on) |
@@ -149,6 +206,7 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Principal All-Source Intelligence Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-principal-all-source-intelligence-analyst) |
 | **Autonomy and Computer Vision Product Owner** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-autonomy-and-computer-vision-product-owner) |
 | **DevSecOps Engineer/Administrator** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-devsecops-engineer-administrator) |
+| **Postdoc Combinatorics** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-combinatorics) |
 | **Project Manager** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-project-manager) |
 | **Assistant Engineer/Analyst II** | Retube Installation Tooling | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-assistant-engineer-analyst-ii-retube-installation-tooling) |
 | **Product Analyst (Oracle EBS/Fusion)** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-product-analyst-oracle-ebs-fusion) |
@@ -175,64 +233,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **AI/ML Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-ml-engineer-2) |
 | **Full Stack Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-full-stack-software-engineer-2) |
 | **Cloud Systems Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cloud-systems-engineer-2) |
-| **CNO Tool Developer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cno-tool-developer) |
-| **AI Governance Lead** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-governance-lead) |
-| **Cyber Threat Operations & Intelligence Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cyber-threat-operations-intelligence-analyst) |
-| **Data Scientist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-data-scientist-2) |
-| **Data Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-data-analyst) |
-| **AI Engineer, Principal** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-engineer-principal) |
-| **Lead Software Solutions Architect** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-lead-software-solutions-architect) |
-| **Cybersecurity Specialist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cybersecurity-specialist) |
-| **Junior Software Developer** | Parsons Corporation | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-corporation-junior-software-developer) |
-| **AI Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-engineer) |
-| **Cyber Threat Intelligence Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cyber-threat-intelligence-analyst) |
-| **AI/ML Automation Engineer/Developer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-ml-automation-engineer-developer) |
-| **Cloud Systems Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cloud-systems-engineer) |
-| **Cyber Systems Specialist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cyber-systems-specialist) |
-| **Cybersecurity Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cybersecurity-engineer-2) |
-| **Full Stack Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-full-stack-software-engineer) |
-| **Cyber Threat Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cyber-threat-analyst) |
-| **AI DevOps Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-devops-engineer) |
-| **AI/ML Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-ml-engineer) |
-| **ABAD Cyber Security Engineer Associate** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-abad-cyber-security-engineer-associate) |
-| **Software Developer Senior/ AI/ML** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-developer-senior-ai-ml) |
-| **Cybersecurity Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cybersecurity-engineer) |
-| **Data Scientist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-data-scientist) |
-| **Frontend Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-frontend-engineer) |
-| **CNO Developer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cno-developer) |
-| **Senior GIS/CAD Technician** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-gis-cad-technician) |
-| **GIS Specialist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-gis-specialist) |
-| **GIS Analyst II** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-gis-analyst-ii-2) |
-| **GIS Analyst II** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-gis-analyst-ii) |
-| **GIS Developer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-gis-developer-2) |
-| **GIS Developer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-gis-developer) |
-| **Senior GIS Manager** | Mace | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mace-senior-gis-manager) |
-| **Environmental GIS and Data Manager** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-environmental-gis-and-data-manager) |
-| **GIS Configuration Engineer** | Rail and Transit | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-gis-configuration-engineer-rail-and-transit) |
-| **AEGIS Based Defense Systems Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-aegis-based-defense-systems-analyst) |
-| **AEGIS Based Defense SM 3 Technical Monitor Systems Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-aegis-based-defense-sm-3-technical-monitor-systems-analyst) |
-| **Army C-UAS SETA Contract Incumbents** | Parsons Corporation | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-corporation-army-c-uas-seta-contract-incumbents) |
-| **AEGIS Based Defense Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-aegis-based-defense-software-engineer) |
-| **Software and Hardware Integration Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-and-hardware-integration-engineer) |
-| **Software/Web Developer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-web-developer) |
-| **UX/UI Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ux-ui-software-engineer-2) |
-| **Software Engineer, II** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-engineer-ii-3) |
-| **Software Specialist 3** | Business Architecture Analyst | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-specialist-3-business-architecture-analyst-gateway-hudso) |
-| **Software Engineer, Lead** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-engineer-lead) |
-| **Senior Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-software-engineer-4) |
-| **Software Engineer / Research Scientist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-engineer-research-scientist) |
-| **Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-engineer-2) |
-| **Software Engineer, Mid-level** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-engineer-mid-level) |
-| **Senior Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-software-engineer-3) |
-| **UX/UI Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ux-ui-software-engineer) |
-| **Software Engineer, II** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-engineer-ii-2) |
-| **Software Solutions Architect** | TS/SCI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-solutions-architect-ts-sci) |
-| **Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-engineer) |
-| **Software Engineer, II** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-software-engineer-ii) |
-| **Senior Systems Integration Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-systems-integration-engineer) |
-| **Senior Cloud Engineer** | TS/SCI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-cloud-engineer-ts-sci) |
-| **Senior Software Developer** | TS/SCI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-corporation-senior-software-developer-ts-sci) |
-| **Senior Data Scientist** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-senior-data-scientist) |
 
 <!-- OPPORTUNITIES:END -->
 
