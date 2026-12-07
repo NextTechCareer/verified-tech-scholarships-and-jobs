@@ -38,10 +38,8 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
-| **Integrity & Compliance Analyst** | Linxon | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/linxon-integrity-compliance-analyst) |
 | **Senior Process Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-senior-process-engineer) |
 | **Sr Principal Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-sr-principal-engineer) |
-| **HR Systems Analyst (SAP SuccessFactors)** | Linxon | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/linxon-hr-systems-analyst-sap-successfactors) |
 | **Senior Design Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-senior-design-engineer) |
 | **Process Engineer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-process-engineer) |
 | **Principal Engineer** | Process | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-principal-engineer-process) |
@@ -86,7 +84,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **National Consultant: Software Engineer** | UNESCO | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unesco-national-consultant-software-engineer) |
 | **Fire Remote Sensing Specialist** | Food and Agriculture Organization of the United Nations (FAO) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/food-and-agriculture-organization-o-fire-remote-sensing-specialist) |
 | **Support and Applications Administrator** | Universal Postal Union | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/universal-postal-union-support-and-applications-administrator) |
-| **ICT Analyst** | UAS | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unops-ict-analyst-uas) |
 | **Remote Sensing and GIS Specialist** | Food and Agriculture Organization of the United Nations (FAO) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/food-and-agriculture-organization-o-remote-sensing-and-gis-specialist) |
 | **Data Engineer, Rio de Janeiro Mayors Challenge** | UNDP | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/undp-data-engineer-rio-de-janeiro-mayors-challenge) |
 | **Development of Data Governance Policy in Yemen** | UN-ESCWA | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/un-escwa-development-of-data-governance-policy-in-yemen) |
@@ -233,6 +230,9 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **AI/ML Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-ml-engineer-2) |
 | **Full Stack Software Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-full-stack-software-engineer-2) |
 | **Cloud Systems Engineer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cloud-systems-engineer-2) |
+| **CNO Tool Developer** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cno-tool-developer) |
+| **AI Governance Lead** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-ai-governance-lead) |
+| **Cyber Threat Operations & Intelligence Analyst** | Parsons | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/parsons-cyber-threat-operations-intelligence-analyst) |
 
 <!-- OPPORTUNITIES:END -->
 
