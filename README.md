@@ -28,6 +28,61 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
+| **Engineering Manager (Ingestion)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-engineering-manager-ingestion) |
+| **Software Engineering Manager** | Search Relevance | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineering-manager-search-relevance) |
+| **Engineering Manager II, Performance Ad Formats** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-engineering-manager-ii-performance-ad-formats) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-16) |
+| **Engineering Manager** | Databricks SQL Control Plane | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/engineering-manager-databricks-sql-control-plane) |
+| **Sr. Solutions Architect** | Public Sector | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-public-sector) |
+| **Software Engineering Manager** | IAM Team | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineering-manager-iam-team-control-plane) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-15) |
+| **Engineering Manager II, Database and Indexer Platform** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-engineering-manager-ii-database-and-indexer-platform) |
+| **Sr. Solutions Architect (Lakebase)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-lakebase) |
+| **Software Engineering Manager** | Global UX | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineering-manager-global-ux-applications-platform) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-14) |
+| **Engineering Manager, CustomerLake Profile Agents** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-engineering-manager-customerlake-profile-agents) |
+| **Director, Product Management** | Personalization & Marketplace | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-director-product-management-personalization-marketplace) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-13) |
+| **Sr. Solutions Architect (Greater China)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-greater-china) |
+| **Software Engineer II (Networking)** | Platform Infra | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-networking-platform-infra) |
+| **Engineering Manager** | Compute Infra | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-engineering-manager-compute-infra) |
+| **Director, Machine Learning Engineering, Ads Quality** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-director-machine-learning-engineering-ads-quality) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-12) |
+| **Sr. Solutions Architect** | FSI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-fsi) |
+| **Director, Machine Learning Engineering, Ads Measurement** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-director-machine-learning-engineering-ads-measurement) |
+| **Director of Engineering (Data Infrastructure)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-director-of-engineering-data-infrastructure) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-11) |
+| **Director, Engineering-Agentic Ads Business Platform** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-director-engineering-agentic-ads-business-platform) |
+| **Director, Field Engineering Emerging Enterprises & Startups** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-director-field-engineering-emerging-enterprises-startups) |
+| **Sr. Solutions Architect** | Financial Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-financial-services-3) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-10) |
+| **Data Science Manager II, Search Quality & Intelligence** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-data-science-manager-ii-search-quality-intelligence) |
+| **Software Engineer II (Go)** | Observability | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-go-observability-integrations) |
+| **Director, Field Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-director-field-engineering-2) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-9) |
+| **Sr. Solutions Architect** | Financial Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-financial-services-2) |
+| **Data Science Manager II, Content** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-data-science-manager-ii-content) |
+| **Director, Field Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-director-field-engineering) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-8) |
+| **Sr. Solutions Architect** | Financial Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-financial-services) |
+| **Software Engineer II, Data Analytics and Engineering** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-software-engineer-ii-data-analytics-and-engineering) |
+| **Deputy Facility Security Officer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-deputy-facility-security-officer) |
+| **Sr. Solutions Architect (Energy)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-energy) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-7) |
+| **Delivery Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-delivery-solutions-architect-2) |
+| **Systems Engineer, Tech Foundations (Jira cloud)** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-systems-engineer-tech-foundations-jira-cloud) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-6) |
+| **Sr. Solutions Architect** | Digital Native Business | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-digital-native-business) |
+| **Delivery Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-delivery-solutions-architect) |
+| **Staff Software Engineer, Tech Foundations** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-tech-foundations) |
+| **Sr. Solutions Architect, CustomerLake** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-customerlake-2) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-5) |
+| **Staff Software Engineer, Prototyping Platform (Full Stack)** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-prototyping-platform-full-stack) |
+| **Sr. Solutions Architect (CustomerLake)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-customerlake) |
+| **Customer Enablement Architect (Capability Engineering & AI Adoption)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-customer-enablement-architect-capability-engineering-ai-adoption) |
+| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-4) |
+| **Staff Software Engineer, Payments (AirCover Insurance Platform)** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-payments-aircover-insurance-platform) |
+| **Associate Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-associate-forward-deployed-engineer-3) |
 | **Sr. Solutions Architect** | Automotive | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-automotive) |
 | **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-3) |
 | **Site Reliability Engineer** | Platform Reliability | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-site-reliability-engineer-platform-reliability) |
@@ -78,6 +133,13 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Software Engineer, Analytics Infrastructure** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-software-engineer-analytics-infrastructure) |
 | **Sr. Software Engineer** | Storage I/O | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-storage-i-o) |
 | **AI Engineer** | Forward Deployed Engineer | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-ai-engineer-forward-deployed-engineer) |
+| **Senior Support Engineer (GovOps)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-support-engineer-govops) |
+| **Sr Software Engineer** | Public Sector | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-public-sector) |
+| **Senior Staff Software Engineer, Payments** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-staff-software-engineer-payments) |
+| **AI Automation Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-ai-automation-engineer) |
+| **Sr. Software Engineer** | Observability | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-observability) |
+| **Senior Staff Software Engineer, Marketing Technology** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-staff-software-engineer-marketing-technology) |
+| **Engineering Manager, External Search & AI Optimization** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-engineering-manager-external-search-ai-optimization) |
 | **Senior Staff Software Engineer** | Security Infrastructure | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-software-engineer-security-infrastructure) |
 | **Sr. Software Engineer** | Ingestion Core team | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-ingestion-core-team) |
 | **Senior Staff Machine Learning Engineer, Trust** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-staff-machine-learning-engineer-trust) |
@@ -166,68 +228,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Sr. Product Manager, Compute Platform** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-product-manager-compute-platform) |
 | **Senior Site Reliability Engineer (Hosted Infra)** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-site-reliability-engineer-hosted-infra) |
 | **Senior Engineering Manager, Media Foundation** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-engineering-manager-media-foundation) |
-| **Software Engineer 3, Query Optimization** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-query-optimization) |
-| **Sr Production Engineer- Public Sector** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-production-engineer-public-sector) |
-| **Senior Security Solutions Architect- SIEM** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-security-solutions-architect-siem) |
-| **Senior Data Scientist, People Analytics & Research** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-data-scientist-people-analytics-research) |
-| **Software Engineer 3, Kubernetes Platform** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-kubernetes-platform) |
-| **Sr Platform Monitoring Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-platform-monitoring-engineer) |
-| **Senior Solutions Architect** | Lakebase | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-solutions-architect-lakebase) |
-| **Senior Data Scientist, Guest & Host** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-data-scientist-guest-host) |
-| **Software Engineer 3, Kubernetes** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-kubernetes) |
-| **Sr. Partner Solutions Architect** | Customer Lake & Lakewatch | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-partner-solutions-architect-customer-lake-lakewatch) |
-| **Senior Counsel, Product Privacy** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-counsel-product-privacy) |
-| **Senior Solutions Architect (Growth Accounts)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-solutions-architect-growth-accounts) |
-| **Senior Security Research Engineer** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-security-research-engineer) |
-| **Senior AI Enablement Lead** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-ai-enablement-lead) |
-| **Sr. Partner Marketing Manager, AWS & AI Partners** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-partner-marketing-manager-aws-ai-partners) |
-| **Software Engineer 3, Identity and Access Management** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-identity-and-access-management) |
-| **Senior Product Manager** | US Public Sector | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-product-manager-us-public-sector) |
-| **Sr. Manager, Security — Continuous Monitoring** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-security-continuous-monitoring) |
-| **Software Engineer 3** | Enterprise Architecture | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-enterprise-architecture) |
-| **Sr. Manager, Field Engineering** | Telco | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-telco) |
-| **Cyber Security Specialist** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-cyber-security-specialist) |
-| **Data & Integration Developer** | AtkinsRéalis | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/atkinsr-alis-data-integration-developer) |
-| **Software Engineer 3, Enterprise Advanced** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-enterprise-advanced) |
-| **Sr. Manager, Field Engineering** | Real Money Games | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-real-money-games) |
-| **Product Manager, LATAM** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-product-manager-latam) |
-| **Software Engineer 3, Database Integration and Observability** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-database-integration-and-observability) |
-| **Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-solutions-architect-edw-enterprise-data-warehouse-migratio) |
-| **Product Manager, API Platform** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-product-manager-api-platform) |
-| **Software Engineer 3, Cloud Payments** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-cloud-payments) |
-| **Sr. Manager, Field Engineering** | Financial Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-financial-services) |
-| **Product Manager, AI Trip Planning** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-product-manager-ai-trip-planning) |
-| **Sr. Manager, Field Engineering** | Enterprise | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-enterprise) |
-| **Software Engineer 3, Billing Platform** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-billing-platform) |
-| **Principal Machine Learning Engineer- LLM Fine-tuning and Optimization** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-principal-machine-learning-engineer-llm-fine-tuning-and-optimizat) |
-| **Software Engineer 3, Atlas Clusters Workload Management** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-atlas-clusters-workload-management) |
-| **Sr. Manager, Field Engineering** | Emerging Enterprise | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-emerging-enterprise) |
-| **Senior Solutions Architect** | Digital Natives | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-solutions-architect-digital-natives) |
-| **Senior Product Manager** | Self service cloud | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-product-manager-self-service-cloud) |
-| **Operations Engineer, BizTech** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-operations-engineer-biztech) |
-| **Sr. Manager Field Engineering, Digital Natives & Emerging Enterprise France** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-digital-natives-emerging-enterprise) |
-| **Senior Solutions Architect (Banking, Financial Services)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-solutions-architect-banking-financial-services) |
-| **Sr. Manager, Field Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering) |
-| **Manager, Engineering, Dev AI** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-manager-engineering-dev-ai) |
-| **Software Engineer 3, Atlas Clusters Platform** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-atlas-clusters-platform) |
-| **Sr. Manager, Engineering** | Search | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-engineering-search) |
-| **Senior Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-solutions-architect) |
-| **Senior Platform Productivity Engineer** | Core/Infra | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/senior-platform-productivity-engineer-core-infra-elasticsearch) |
-| **Manager, Data Science** | Marketplace Intelligence & Forecasting | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-manager-data-science-marketplace-intelligence-forecasting) |
-| **Software Engineer 3, Atlas Agent Engine** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-atlas-agent-engine) |
-| **Senior Platform Engineer** | Developer Productivity | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-platform-engineer-developer-productivity) |
-| **Software Engineer 3, AI Framework Integrations** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-ai-framework-integrations) |
-| **Senior Software Frontend Engineer – Dashboards** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-software-frontend-engineer-dashboards) |
-| **Sr. Manager, Engineering** | AI/BI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-engineering-ai-bi) |
-| **Machine Learning Engineer, Assistance Engineering** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-machine-learning-engineer-assistance-engineering) |
-| **Sr. Manager – Data & AI Support Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-data-ai-support-engineering) |
-| **Senior Software Engineer** | Infrastructure and Tools | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-software-engineer-infrastructure-and-tools) |
-| **Lead Platform Manager, Tech Foundations** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-lead-platform-manager-tech-foundations) |
-| **Sr. IT Site Reliability Software Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-it-site-reliability-software-engineer) |
-| **Senior Manager, Endpoint Protections** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-manager-endpoint-protections) |
-| **Lead, AML Risk Assessment & Product Governance** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-lead-aml-risk-assessment-product-governance) |
-| **Software Engineer 3, Agentic Integrations** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-3-agentic-integrations) |
-| **Sr. Forward Deployed Engineer** | Public Sector | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-forward-deployed-engineer-public-sector) |
 
 <!-- OPPORTUNITIES:END -->
 
