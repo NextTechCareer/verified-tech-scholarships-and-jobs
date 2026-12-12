@@ -28,206 +28,206 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-21) |
-| **Evergreen Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-evergreen-solutions-architect) |
-| **Sr. Solutions Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-engineer) |
-| **Senior Product Manager, Deceptive Content** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-senior-product-manager-deceptive-content) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-20) |
-| **Sr. Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-forward-deployed-engineer) |
-| **Sr. Solutions Architect** | Travel and Hospitality | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-travel-and-hospitality) |
-| **Engineering Manager** | UI Platform | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-engineering-manager-ui-platform) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-19) |
-| **Principal Machine Learning Engineer, Ads Quality** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-principal-machine-learning-engineer-ads-quality) |
-| **Engineering Manager** | Streaming | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-engineering-manager-streaming) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-18) |
-| **Machine Learning Intern 2027** | Pinterest | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-machine-learning-intern-2027) |
-| **Engineering Manager** | Notebook Dataplane | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-engineering-manager-notebook-dataplane) |
-| **Sr. Solutions Architect** | Retail, Travel & Hospitality | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-retail-travel-hospitality) |
-| **Machine Learning Intern** | Pinterest | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-machine-learning-intern) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-17) |
-| **Sr. Solutions Architect** | Public Sector (Manufacturing / Supply Chain) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-public-sector-manufacturing-supply-chain) |
-| **Engineering Manager (Ingestion)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-engineering-manager-ingestion) |
-| **Software Engineering Manager** | Search Relevance | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineering-manager-search-relevance) |
-| **Engineering Manager II, Performance Ad Formats** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-engineering-manager-ii-performance-ad-formats) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-16) |
-| **Engineering Manager** | Databricks SQL Control Plane | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/engineering-manager-databricks-sql-control-plane) |
-| **Sr. Solutions Architect** | Public Sector | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-public-sector) |
-| **Software Engineering Manager** | IAM Team | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineering-manager-iam-team-control-plane) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-15) |
-| **Engineering Manager II, Database and Indexer Platform** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-engineering-manager-ii-database-and-indexer-platform) |
-| **Sr. Solutions Architect (Lakebase)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-lakebase) |
-| **Software Engineering Manager** | Global UX | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineering-manager-global-ux-applications-platform) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-14) |
-| **Engineering Manager, CustomerLake Profile Agents** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-engineering-manager-customerlake-profile-agents) |
-| **Director, Product Management** | Personalization & Marketplace | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-director-product-management-personalization-marketplace) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-13) |
-| **Sr. Solutions Architect (Greater China)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-greater-china) |
-| **Software Engineer II (Networking)** | Platform Infra | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-networking-platform-infra) |
-| **Engineering Manager** | Compute Infra | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-engineering-manager-compute-infra) |
-| **Director, Machine Learning Engineering, Ads Quality** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-director-machine-learning-engineering-ads-quality) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-12) |
-| **Sr. Solutions Architect** | FSI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-fsi) |
-| **Director, Machine Learning Engineering, Ads Measurement** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-director-machine-learning-engineering-ads-measurement) |
-| **Director of Engineering (Data Infrastructure)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-director-of-engineering-data-infrastructure) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-11) |
-| **Director, Engineering-Agentic Ads Business Platform** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-director-engineering-agentic-ads-business-platform) |
-| **Director, Field Engineering Emerging Enterprises & Startups** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-director-field-engineering-emerging-enterprises-startups) |
-| **Sr. Solutions Architect** | Financial Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-financial-services-3) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-10) |
-| **Data Science Manager II, Search Quality & Intelligence** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-data-science-manager-ii-search-quality-intelligence) |
-| **Software Engineer II (Go)** | Observability | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-go-observability-integrations) |
-| **Director, Field Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-director-field-engineering-2) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-9) |
-| **Sr. Solutions Architect** | Financial Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-financial-services-2) |
-| **Data Science Manager II, Content** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-data-science-manager-ii-content) |
-| **Director, Field Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-director-field-engineering) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-8) |
-| **Sr. Solutions Architect** | Financial Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-financial-services) |
-| **Software Engineer II, Data Analytics and Engineering** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-software-engineer-ii-data-analytics-and-engineering) |
-| **Deputy Facility Security Officer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-deputy-facility-security-officer) |
-| **Sr. Solutions Architect (Energy)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-energy) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-7) |
-| **Delivery Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-delivery-solutions-architect-2) |
-| **Systems Engineer, Tech Foundations (Jira cloud)** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-systems-engineer-tech-foundations-jira-cloud) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-6) |
-| **Sr. Solutions Architect** | Digital Native Business | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-digital-native-business) |
-| **Delivery Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-delivery-solutions-architect) |
-| **Staff Software Engineer, Tech Foundations** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-tech-foundations) |
-| **Sr. Solutions Architect, CustomerLake** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-customerlake-2) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-5) |
-| **Staff Software Engineer, Prototyping Platform (Full Stack)** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-prototyping-platform-full-stack) |
-| **Sr. Solutions Architect (CustomerLake)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-customerlake) |
-| **Customer Enablement Architect (Capability Engineering & AI Adoption)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-customer-enablement-architect-capability-engineering-ai-adoption) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-4) |
-| **Staff Software Engineer, Payments (AirCover Insurance Platform)** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-payments-aircover-insurance-platform) |
-| **Associate Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-associate-forward-deployed-engineer-3) |
-| **Sr. Solutions Architect** | Automotive | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-automotive) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-3) |
-| **Site Reliability Engineer** | Platform Reliability | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-site-reliability-engineer-platform-reliability) |
-| **Staff Software Engineer, iOS Platform** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-ios-platform) |
-| **Associate Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-associate-forward-deployed-engineer-2) |
-| **Sr. Solutions Architect** | AI Natives Business | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect-ai-natives-business) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-2) |
-| **Site Reliability Engineer** | Platform Infrastructure | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-site-reliability-engineer-platform-infrastructure) |
-| **Staff Software Engineer** | Hosting Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-hosting-services) |
-| **Associate Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-associate-forward-deployed-engineer) |
-| **Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect) |
-| **Senior Value Engineer** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-value-engineer) |
-| **Staff Software Engineer, Guest & Host** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-guest-host) |
-| **Applied AI Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-applied-ai-engineer) |
-| **Software Engineer, Web Products** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-software-engineer-web-products) |
-| **Senior Support Engineer** | 3rd Shift | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-support-engineer-3rd-shift) |
-| **Staff Software Engineer, Data Warehouse** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-data-warehouse) |
-| **Applied AI Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-applied-ai-architect) |
-| **Software Engineer, Infrastructure** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-software-engineer-infrastructure-2) |
-| **Senior Support Engineer** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-support-engineer) |
-| **Staff Software Engineer, Data Authoring** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-data-authoring) |
-| **AI Transformation Leader** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-ai-transformation-leader) |
-| **Software Engineer (Infrastructure)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-software-engineer-infrastructure) |
-| **Staff Software Engineer, Cloud Infrastructure** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-software-engineer-cloud-infrastructure) |
-| **Senior Solutions Architect** | Security Specialist | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-solutions-architect-security-specialist) |
-| **AI Sales Director** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-ai-sales-director) |
-| **Software Engineer** | Distributed Data Systems | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-software-engineer-distributed-data-systems) |
-| **Senior Solution Architect Security Specialist** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-solution-architect-security-specialist) |
-| **Staff Platform Manager** | GTM & Ops Tooling | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-platform-manager-gtm-ops-tooling) |
-| **Staff Machine Learning Engineer, Traffic Intelligence** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-machine-learning-engineer-traffic-intelligence) |
-| **Software Engineer** | Database Engine Internals | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-software-engineer-database-engine-internals) |
-| **Staff Machine Learning Engineer, Assistance Engineering** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-machine-learning-engineer-assistance-engineering) |
-| **Senior Software Engineer** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-software-engineer) |
-| **Senior Software Engineer (TypeScript, Node)** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-software-engineer-typescript-node) |
-| **Staff Machine Learning Engineer, AI Platform** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-machine-learning-engineer-ai-platform) |
-| **Software Engineer** | Backend | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-software-engineer-backend) |
-| **Staff iOS Engineer, App Foundation** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-ios-engineer-app-foundation) |
-| **Senior Software Engineer** | Streams | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-software-engineer-streams-observability) |
-| **AI Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-ai-forward-deployed-engineer) |
-| **Staff Data Scientist** | Martech Platform (ML/Algos) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-data-scientist-martech-platform-ml-algos) |
-| **Skills Systems Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-skills-systems-architect) |
-| **AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-ai-engineer-forward-deployed-engineering-ai-fde-u-s-public-sector) |
-| **Staff Data Scientist, Marketplace Intelligence and Forecasting** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-data-scientist-marketplace-intelligence-and-forecasting) |
-| **Sr. Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-solutions-architect) |
-| **Senior Software Engineer** | Storage Engine, Database Internals | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-software-engineer-storage-engine-database-internals) |
-| **AI Engineer – Forward Deployed Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-ai-engineer-forward-deployed-engineering) |
-| **Senior Technical Solutions Engineer (Platform)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-technical-solutions-engineer-platform) |
-| **Software Engineer, Analytics Infrastructure** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-software-engineer-analytics-infrastructure) |
-| **Sr. Software Engineer** | Storage I/O | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-storage-i-o) |
-| **AI Engineer** | Forward Deployed Engineer | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-ai-engineer-forward-deployed-engineer) |
-| **Senior Support Engineer (GovOps)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-support-engineer-govops) |
-| **Sr Software Engineer** | Public Sector | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-public-sector) |
-| **Senior Staff Software Engineer, Payments** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-staff-software-engineer-payments) |
-| **AI Automation Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-ai-automation-engineer) |
-| **Sr. Software Engineer** | Observability | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-observability) |
-| **Senior Staff Software Engineer, Marketing Technology** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-staff-software-engineer-marketing-technology) |
-| **Engineering Manager, External Search & AI Optimization** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-engineering-manager-external-search-ai-optimization) |
-| **Senior Staff Software Engineer** | Security Infrastructure | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-software-engineer-security-infrastructure) |
-| **Sr. Software Engineer** | Ingestion Core team | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-ingestion-core-team) |
-| **Senior Staff Machine Learning Engineer, Trust** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-staff-machine-learning-engineer-trust) |
-| **Senior Staff Software Engineer** | Search Quality | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-software-engineer-search-quality) |
-| **Technical Services Engineer (Weekend working)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-technical-services-engineer-weekend-working) |
-| **Sr Software Engineer, Infrastructure** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-infrastructure) |
-| **Senior Staff Machine Learning Engineer, Post Training** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-staff-machine-learning-engineer-post-training) |
-| **Senior Staff Software Engineer** | Networking | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-software-engineer-networking) |
-| **Technical Services Engineer (Weekend Shift)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-technical-services-engineer-weekend-shift) |
-| **Sr. Software Engineer- Databricks AI** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/sr-software-engineer-databricks-ai) |
-| **Senior Software Engineer** | Serverless | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-software-engineer-serverless-platform-control-plane) |
-| **Senior Staff Software Engineer** | Lakeflow Pipelines Datasets | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-software-engineer-lakeflow-pipelines-datasets) |
-| **Technical Services Engineer, Infrastructure** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-technical-services-engineer-infrastructure) |
-| **Senior Staff Machine Learning Engineer, Data & Eval** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-staff-machine-learning-engineer-data-eval) |
-| **Senior Software Engineer** | Query Engine, Database Internals | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-software-engineer-query-engine-database-internals) |
-| **Sr Software Engineer- CXI** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-cxi) |
-| **Senior Staff Data Scientist, Guest & Host** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-staff-data-scientist-guest-host) |
-| **Senior Staff Software Engineer** | IAM | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-software-engineer-iam) |
-| **Sr Software Engineer- Customer Experience Intelligence (CXI)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-customer-experience-intelligence-cxi) |
-| **Senior Staff Data Scientist** | Community Engagement (Inference) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-staff-data-scientist-community-engagement-inference) |
-| **Sr. Software Engineer** | Backend | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-backend) |
-| **Senior Staff Software Engineer** | Enzyme | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-software-engineer-enzyme) |
-| **Senior Software Engineer, Service Tools** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-software-engineer-service-tools) |
-| **Sr. Software Engineer** | AI Gateway | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-ai-gateway) |
-| **Senior Software Engineer, Marketing Technology** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-software-engineer-marketing-technology) |
-| **Sr Software Engineer** | Agentic Applications (Full Stack) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-agentic-applications-full-stack) |
-| **Senior Software Engineer, iOS Platform** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-software-engineer-ios-platform) |
-| **Sr Software Engineer, Agentic Applications** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-software-engineer-agentic-applications) |
-| **Senior Software Engineer, Experimentation Platform** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-software-engineer-experimentation-platform) |
-| **Senior Software Engineer, Experimentation Interfaces** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-software-engineer-experimentation-interfaces) |
-| **Sr. Security Engineer, Enterprise Security** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-security-engineer-enterprise-security) |
-| **Technical Services Engineer** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-technical-services-engineer) |
-| **Senior Staff Software Engineer** | Delta | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-software-engineer-delta) |
-| **Sr. Research Scientist** | Agent Flywheel | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-research-scientist-agent-flywheel) |
-| **Senior Software Engineer** | Platform Billing Core | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-software-engineer-platform-billing-core) |
-| **Senior Software Engineer, Analytics Infrastructure** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-software-engineer-analytics-infrastructure) |
-| **Sr. Product Manager, Lakeflow** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-product-manager-lakeflow) |
-| **Senior Security Engineer, Threat Detection & Incident Response** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-security-engineer-threat-detection-incident-response) |
-| **Staff Technical Program Manager, Growth** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-staff-technical-program-manager-growth) |
-| **Senior Staff Software Engineer** | Backend | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-software-engineer-backend) |
-| **Senior Mobile Software Engineer, Quality Engineering** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-mobile-software-engineer-quality-engineering) |
-| **Sr. Product Manager, Lakebase/Lakehouse** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-product-manager-lakebase-lakehouse) |
-| **Staff Site Reliability Engineer, Infrastructure Security** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-staff-site-reliability-engineer-infrastructure-security) |
-| **Senior Staff Software Engineer** | App and Partner Ecosystem | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-software-engineer-app-and-partner-ecosystem) |
-| **Senior Manager, Supply Tech Platform Management** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-manager-supply-tech-platform-management) |
-| **Staff Site Reliability Engineer, InfraSec** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-staff-site-reliability-engineer-infrasec) |
-| **Sr Product Manager, Employee Experience** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-product-manager-employee-experience) |
-| **Senior Staff Software Engineer, AI Runtime** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-software-engineer-ai-runtime) |
-| **Senior Manager, Platform Product Management (Payments)** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-manager-platform-product-management-payments) |
-| **Senior Software Engineer** | Performance Tuning | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/senior-software-engineer-performance-tuning-elasticsearch) |
-| **Staff Research Scientist** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-staff-research-scientist) |
-| **Senior Staff Security Assurance Engineer** | Public Sector | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-staff-security-assurance-engineer-public-sector) |
-| **Sr. Product Manager, Data Governance** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-product-manager-data-governance) |
-| **Staff Product Manager** | Internal AI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-staff-product-manager-internal-ai) |
-| **Senior Specialist Solutions Engineer (Security, Networking, Cloud Platform)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-specialist-solutions-engineer-security-networking-cloud-pl) |
-| **Senior Machine Learning Engineer, Trust** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-machine-learning-engineer-trust) |
-| **Sr. Product Manager, Data Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-product-manager-data-engineering) |
-| **Senior Machine Learning Engineer, Relevance** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-machine-learning-engineer-relevance) |
-| **Senior Specialist Solutions Architect (AI/ML)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-specialist-solutions-architect-ai-ml) |
-| **Staff Product Manager, Atlas Infinite** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-staff-product-manager-atlas-infinite) |
-| **Senior Software Engineer** | Node | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-software-engineer-node-search-inference-platform) |
-| **Senior Machine Learning Engineer, Assistance Foundations** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-machine-learning-engineer-assistance-foundations) |
-| **Staff Product Manager, Atlas Clusters** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-staff-product-manager-atlas-clusters) |
-| **Sr. Product Manager, Databricks Repos** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/sr-product-manager-databricks-repos) |
-| **Senior Machine Learning Engineer, Assistance Engineering** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-machine-learning-engineer-assistance-engineering) |
-| **Senior Software Engineer** | IAM | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-software-engineer-iam-control-plane) |
-| **Staff Product Manager** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-staff-product-manager) |
-| **Senior Integration Engineer** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-integration-engineer) |
-| **Senior Software Engineer** | EDR Workflows | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-software-engineer-edr-workflows-security) |
-| **Senior Solutions Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-senior-solutions-engineer) |
+| **Solutions Architect (Pre-sales)** | Utilities/ Energy | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-pre-sales-utilities-energy) |
+| **Staff Product Manager, SAP** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-product-manager-sap) |
+| **Solutions Architect (Pre-sales)** | Retail & Consumer Goods | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-pre-sales-retail-consumer-goods) |
+| **Staff Product Manager, Agentic AI Applications** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-product-manager-agentic-ai-applications) |
+| **Senior Data Analyst** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-data-analyst) |
+| **Principal Security Field Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-principal-security-field-engineer) |
+| **Solutions Architect (Pre-sales)** | Public Sector | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-pre-sales-public-sector) |
+| **Staff Product Manager** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-product-manager-2) |
+| **Principal Product Manager Agents and Context** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-principal-product-manager-agents-and-context) |
+| **Principal Engineer, Compute Fleet Management** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-principal-engineer-compute-fleet-management) |
+| **Solutions Architect (Pre-sales) – Manufacturing & Automotive** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-pre-sales-manufacturing-automotive) |
+| **Principal Brand Content & AI Search Visibility** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-principal-brand-content-ai-search-visibility) |
+| **Staff Product Manager** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-product-manager) |
+| **Solutions Architect (Pre-sales)** | Kansai Region | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-pre-sales-kansai-region) |
+| **Pre-sales Field Engineering Manager (Retail & CPG)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-pre-sales-field-engineering-manager-retail-cpg) |
+| **Staff Production Engineer** | Public Sector | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-production-engineer-public-sector) |
+| **Solutions Architect (Pre-sales)** | FSI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-pre-sales-fsi) |
+| **Principal Java Engineer** | Distributed Systems, Serverless | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-principal-java-engineer-distributed-systems-serverless) |
+| **Partner Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-partner-solutions-architect) |
+| **Staff Product Designer, AI Products** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-product-designer-ai-products) |
+| **Solutions Architect (Portuguese Speaking)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-portuguese-speaking) |
+| **Manager/Sr. Manager, AI Forward Deployed Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-sr-manager-ai-forward-deployed-engineering) |
+| **Staff Product Designer, Agentic Coding** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-product-designer-agentic-coding) |
+| **Senior Consulting Engineer** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-consulting-engineer) |
+| **Staff Partner Engineer, Azure** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-partner-engineer-azure) |
+| **Principal AI Engineer** | Context | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-principal-ai-engineer-context-agents-and-context) |
+| **Manager, Forward Deployed Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-forward-deployed-engineering-3) |
+| **Solutions Architect (Media, Entertainment and Agencies)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-media-entertainment-and-agencies) |
+| **Solutions Architect** | Manufacturing | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-manufacturing-2) |
+| **Principal AI Ecosystem Architect** | OpenAI/Anthropic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-principal-ai-ecosystem-architect-openai-anthropic) |
+| **Staff Machine Learning Engineer, CustomerLake** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-machine-learning-engineer-customerlake) |
+| **Senior Administrator** | Business Systems | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-administrator-business-systems) |
+| **Manager, Forward Deployed Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-forward-deployed-engineering-2) |
+| **Manager, Forward Deployed Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-forward-deployed-engineering) |
+| **Staff Machine Learning Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-machine-learning-engineer) |
+| **Principal AI Ecosystem Architect** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-principal-ai-ecosystem-architect) |
+| **Solutions Architect** | Manufacturing | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-manufacturing) |
+| **Salesforce Developer III** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-salesforce-developer-iii) |
+| **Staff Fullstack Engineer, Agentic Applications** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-fullstack-engineer-agentic-applications-2) |
+| **Solutions Architect** | Lakebase, OLTP | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-lakebase-oltp) |
+| **Manager, Field Engineering** | Strategic Digital Native Business | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering-strategic-digital-native-business) |
+| **Product Manager, Tax and Treasury Systems** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-product-manager-tax-and-treasury-systems) |
+| **Staff Fullstack Engineer, Agentic Applications** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-fullstack-engineer-agentic-applications) |
+| **Manager, Salesforce Revenue Cloud** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-manager-salesforce-revenue-cloud) |
+| **Manager, Field Engineering (Specialist)** | HCLS | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering-specialist-hcls) |
+| **Product Manager, S2P** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-product-manager-s2p) |
+| **Solutions Architect** | Lakebase | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-lakebase) |
+| **Staff Fullstack Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-fullstack-engineer) |
+| **Principal Software Engineer, Security** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-principal-software-engineer-security) |
+| **Manager, Field Engineering** | MFG | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering-mfg) |
+| **Solutions Architect** | Healthcare/Life Sciences Team | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-healthcare-life-sciences-team-2) |
+| **Lead Data Engineer** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-lead-data-engineer) |
+| **Principal Security Research Engineer** | GenAI Security | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-principal-security-research-engineer-genai-security) |
+| **Staff Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-forward-deployed-engineer-3) |
+| **Manager, Field Engineering (Launchpad Program)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering-launchpad-program) |
+| **Manager, Technical Services Engineering** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-technical-services-engineering) |
+| **Solutions Architect** | Healthcare/Life Sciences Team | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-healthcare-life-sciences-team) |
+| **Manager, Field Engineering Italy** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering-italy) |
+| **Staff Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-forward-deployed-engineer-2) |
+| **Full Stack Technical Developer** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-full-stack-technical-developer) |
+| **Solutions Architect (Growth Accounts)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-growth-accounts) |
+| **Manager, Field Engineering (Greater China)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering-greater-china) |
+| **Staff Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-forward-deployed-engineer) |
+| **Staff Developer Advocate** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-developer-advocate) |
+| **Solutions Architect (Genie)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-genie) |
+| **Manager, Site Reliability Engineering** | Storage Layer Service | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-site-reliability-engineering-storage-layer-service) |
+| **Manager, Field Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering-3) |
+| **Manager, Field Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering-2) |
+| **Full Stack Engineer II** | Observability | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-full-stack-engineer-ii-observability) |
+| **Staff Designated Support Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-designated-support-engineer) |
+| **Manager, Product** | AI Builder Experience | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-product-ai-builder-experience) |
+| **Solutions Architect** | Games | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-games-4) |
+| **Staff Backline Engineer – ML/AI** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-backline-engineer-ml-ai) |
+| **Solutions Architect** | Games | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-games-3) |
+| **Manager, FP&A Systems (Pigment)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-fp-a-systems-pigment) |
+| **Manager, Field Engineering France** | Specialist Solutions Architects | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering-france-specialist-solutions-architects) |
+| **Staff Backend Software Engineer (AI Platform)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-staff-backend-software-engineer-ai-platform) |
+| **Manager, Field Engineering France** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering-france) |
+| **Solutions Architect** | Games | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-games-2) |
+| **Sr Video Producer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-video-producer) |
+| **Manager, Engineering** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-engineering) |
+| **Solutions Architect** | Games | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-games) |
+| **Manager, Field Engineering** | Financial Services Industry | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering-financial-services-industry) |
+| **Sr. Technology Partner Director, Security & Observability ISV Partnerships** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-technology-partner-director-security-observability-isv-partner) |
+| **Manager, Field Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-field-engineering) |
+| **Solutions Architect** | FSI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-fsi) |
+| **Manager, Engineering** | AI/BI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-engineering-ai-bi) |
+| **Solutions Architect** | Financial Services & Insurance | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-financial-services-insurance-2) |
+| **Manager, Client Platform Engineering** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-client-platform-engineering) |
+| **Sr. Technical Solutions Engineer** | Platform | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-technical-solutions-engineer-platform) |
+| **Lead, Technical Services Engineer** | Partners | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-lead-technical-services-engineer-partners) |
+| **Solutions Architect** | Financial Services (Insurance) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-financial-services-insurance) |
+| **Manager, Developer Relations** | Open Source | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-developer-relations-open-source-2) |
+| **Director of Product Management, Observability** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-director-of-product-management-observability) |
+| **Lead, Technical Services Engineering** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-lead-technical-services-engineering) |
+| **Sr Technical Solutions Engineering** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-technical-solutions-engineering) |
+| **Solutions Architect** | Financial Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-financial-services-2) |
+| **Manager, Developer Relations** | Open Source | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-developer-relations-open-source) |
+| **Sr Staff Technical Program Manager- Security** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-technical-program-manager-security-2) |
+| **Engineering Manager, Atlas Infinite Backup** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-engineering-manager-atlas-infinite-backup) |
+| **Solutions Architect** | Financial Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-financial-services) |
+| **Director of Data and Analytics, Self Service Cloud** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-director-of-data-and-analytics-self-service-cloud) |
+| **Manager, Delivery Solutions Architects** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-delivery-solutions-architects-2) |
+| **Sr Staff Technical Program Manager- Security** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-technical-program-manager-security) |
+| **Manager, Delivery Solutions Architects** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-delivery-solutions-architects) |
+| **Solutions Architect** | Emerging Enterprise (Startups) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-emerging-enterprise-startups) |
+| **Sr. Staff Technical Program Manager** | Reliability | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-technical-program-manager-reliability-2) |
+| **Manager, Delivery Solutions Architect** | Financial Services | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-manager-delivery-solutions-architect-financial-services) |
+| **Consulting Architect** | Security | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-consulting-architect-security) |
+| **Solutions Architect** | Emerging Enterprise | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-emerging-enterprise) |
+| **Forward Deployed Engineer, Industry Solutions** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-forward-deployed-engineer-industry-solutions) |
+| **Lead Technical Enablement Specialist, Field Capability & Readiness** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-lead-technical-enablement-specialist-field-capability-readiness) |
+| **Sr. Staff Technical Program Manager** | Reliability | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-technical-program-manager-reliability) |
+| **Solutions Architect – Public Sector** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-public-sector) |
+| **Analytics Engineer, HR Analytics** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-analytics-engineer-hr-analytics) |
+| **Lead Solutions Architect – MedTech** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-lead-solutions-architect-medtech) |
+| **Sr. Staff Software Engineer** | Unity Catalog Data Governance | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-software-engineer-unity-catalog-data-governance) |
+| **AI Tool Admin** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-ai-tool-admin) |
+| **Solutions Architect Digital Natives & Scaleups Italy** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-digital-natives-scaleups-italy) |
+| **Lead Solutions Architect** | Generative AI (EMEA Emerging DNB) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-lead-solutions-architect-generative-ai-emea-emerging-dnb-5) |
+| **Sr. Staff Software Engineer — Observability, Insights & Governance** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-software-engineer-observability-insights-governance-2) |
+| **Engineering Manager, Workload Resilience** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-engineering-manager-workload-resilience) |
+| **Solutions Architect** | Digital Natives and Startups | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-digital-natives-and-startups) |
+| **Lead Solutions Architect** | Generative AI (EMEA Emerging DNB) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-lead-solutions-architect-generative-ai-emea-emerging-dnb-4) |
+| **Staff Software Engineer, Serving Infrastructure** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-software-engineer-serving-infrastructure) |
+| **Solutions Architect** | Digital Native Business (Healthtech) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-digital-native-business-healthtech) |
+| **Engineering Manager, Customer Tools** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-engineering-manager-customer-tools) |
+| **Sr. Staff Software Engineer — Observability, Insights & Governance** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-software-engineer-observability-insights-governance) |
+| **Staff Software Engineer, Delivery Infrastructure** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-software-engineer-delivery-infrastructure) |
+| **Lead Solutions Architect** | Generative AI (EMEA Emerging DNB) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-lead-solutions-architect-generative-ai-emea-emerging-dnb-3) |
+| **Engineering Manager, AI Builder Experience** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-engineering-manager-ai-builder-experience) |
+| **Sr. Staff Software Engineer** | Network Platform | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-software-engineer-network-platform) |
+| **Solutions Architect** | Digital Native Business | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-digital-native-business-2) |
+| **Staff Software Engineer, App Promotion** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-software-engineer-app-promotion) |
+| **Lead Solutions Architect** | Generative AI (EMEA Emerging DNB) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-lead-solutions-architect-generative-ai-emea-emerging-dnb-2) |
+| **Sr. Staff Software Engineer** | Managed Tables | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-software-engineer-managed-tables) |
+| **Director of Global Security Engineering** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-director-of-global-security-engineering) |
+| **Solutions Architect** | Digital Native Business | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-digital-native-business) |
+| **Lead Solutions Architect** | Generative AI (EMEA Emerging DNB) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-lead-solutions-architect-generative-ai-emea-emerging-dnb) |
+| **Staff Software Engineer, Ads Formats** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-software-engineer-ads-formats) |
+| **Sr Staff Software Engineer (Backend)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-software-engineer-backend) |
+| **Solutions Architect, CustomerLake** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-customerlake-4) |
+| **Director, Identity & Access Management Engineering** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-director-identity-access-management-engineering) |
+| **Staff Software Engineer** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-software-engineer) |
+| **Lead Solutions Architect** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-lead-solutions-architect) |
+| **Sr. Staff Software Engineer, Agentic Applications** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-software-engineer-agentic-applications-2) |
+| **Solutions Architect, CustomerLake** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-customerlake-3) |
+| **GTM Product Enablement Lead** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-gtm-product-enablement-lead) |
+| **Director, Engineering** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-director-engineering) |
+| **Staff Product Manager, Retail Media & Audiences** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-product-manager-retail-media-audiences) |
+| **Sr. Staff Software Engineer, Agentic Applications** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-software-engineer-agentic-applications) |
+| **Solutions Architect, CustomerLake** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-customerlake-2) |
+| **Consulting Engineer** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-consulting-engineer) |
+| **GTM Motions & Skills Enablement Lead** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-gtm-motions-skills-enablement-lead) |
+| **Staff Product Manager, Privacy** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-product-manager-privacy) |
+| **Sr. Staff Security Software Engineer** | Agentic Security Engineering | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-security-software-engineer-agentic-security-engineering) |
+| **Solutions Architect, CustomerLake** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-customerlake) |
+| **Genie Sales Director (AI/BI)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-genie-sales-director-ai-bi) |
+| **Cloud Operations Engineer** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-cloud-operations-engineer) |
+| **Staff Product Manager, Measurement Partner Optimization** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-product-manager-measurement-partner-optimization) |
+| **Solutions Architect** | CPG and Manufacturing | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-cpg-and-manufacturing) |
+| **Forward Deployed Software Engineering Manager** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-forward-deployed-software-engineering-manager) |
+| **Staff Product Manager, App Install** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-product-manager-app-install) |
+| **Sr. Staff Product Security Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-product-security-engineer) |
+| **Business Systems Analyst 3** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-business-systems-analyst-3) |
+| **Solutions Architect** | Core FSI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-core-fsi) |
+| **Forward Deployed Program Lead** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-forward-deployed-program-lead) |
+| **Staff Product Manager, Ads Quality Ranking** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-product-manager-ads-quality-ranking) |
+| **Sr Staff Production Engineer- Public Sector** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-production-engineer-public-sector) |
+| **Sr. Staff Fullstack Engineer, Agentic Applications** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-fullstack-engineer-agentic-applications) |
+| **Staff Machine Learning Engineer, Shopping Ads** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-machine-learning-engineer-shopping-ads) |
+| **Solutions Architect** | Consumer Packaged Goods (CPG) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-consumer-packaged-goods-cpg) |
+| **Associate Technical Services Engineer** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-associate-technical-services-engineer) |
+| **Forward Deployed Engineer (Full-stack)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-forward-deployed-engineer-full-stack) |
+| **Staff Machine Learning Engineer, Content Understanding** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-machine-learning-engineer-content-understanding) |
+| **Solutions Architect** | Communications, Media, Entertainment & Gaming | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-communications-media-entertainment-gaming) |
+| **Sr. Staff Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-forward-deployed-engineer-2) |
+| **Application Engineer** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-application-engineer) |
+| **Solutions Architect** | Communications, Media, Entertainment and Games | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-communications-media-entertainment-and-games-7) |
+| **Staff Machine Learning Engineer, Ads Lightweight Ranking** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-machine-learning-engineer-ads-lightweight-ranking) |
+| **Sr. Staff Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-staff-forward-deployed-engineer) |
+| **Summer Software Engineer Intern** | MongoDB | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-summer-software-engineer-intern) |
+| **Forward Deployed Engineer (FDE)** | Public Sector | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-forward-deployed-engineer-fde-public-sector) |
+| **Solutions Architect** | Communications, Media, Entertainment and Games | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-communications-media-entertainment-and-games-6) |
+| **Staff Machine Learning Engineer, Ads Bidding & Pacing** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-machine-learning-engineer-ads-bidding-pacing) |
+| **Sr. Specialist Solutions Architect** | Platform Security and Cloud Infrastructure | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-specialist-solutions-architect-platform-security-and-cloud-inf) |
+| **Software Engineer Intern** | MongoDB | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-intern) |
+| **Forward Deployed Engineer (FDE)** | Communications, Media, Entertainment & Games | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-forward-deployed-engineer-fde-communications-media-entertainment) |
+| **Solutions Architect** | Communications, Media, Entertainment and Games | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-communications-media-entertainment-and-games-5) |
+| **Sr. Staff Software Engineer** | Delivery Retrieval Infrastructure | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-sr-staff-software-engineer-delivery-retrieval-infrastructure) |
+| **Sr. Specialist Solutions Architect** | AI&ML Engineer | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-specialist-solutions-architect-ai-ml-engineer) |
+| **Software Engineering Intern, AMER** | MongoDB | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineering-intern-amer) |
+| **Forward Deployed Engineer** | Emerging Enterprise & DNB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-forward-deployed-engineer-emerging-enterprise-dnb) |
+| **Solutions Architect** | Communications, Media, Entertainment and Games | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-communications-media-entertainment-and-games-4) |
+| **Sr. Staff Product Manager, Measurement** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-sr-staff-product-manager-measurement) |
+| **Sr. Specialist Solutions Architect (AI/ML)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-specialist-solutions-architect-ai-ml) |
+| **AI and People Transformation Intern** | MongoDB | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-ai-and-people-transformation-intern) |
+| **Solutions Architect** | Communications, Media, Entertainment and Games | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-solutions-architect-communications-media-entertainment-and-games-3) |
+| **Forward Deployed Engineer** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-forward-deployed-engineer-3) |
+| **Sr. Staff Product Manager, Ads Quality Ranking** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-sr-staff-product-manager-ads-quality-ranking) |
 
 <!-- OPPORTUNITIES:END -->
 
