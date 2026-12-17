@@ -152,7 +152,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Make an Impact with Modern Geo Apps: Web Development & Data Visualization MOOC (Esri Academy)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/make-an-impact-with-modern-geo-apps-web-development-data-visualization-mooc-esri-academy) |
 | **The ArcGIS Imagery MOOC: Geospatial AI, Remote Sensing & Analytics (Esri Academy)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/the-arcgis-imagery-mooc-geospatial-ai-remote-sensing-analytics-esri-academy) |
 | **ArcGIS Cybersecurity Best Practices & Privacy Basics (Esri Academy)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/arcgis-cybersecurity-best-practices-privacy-basics-esri-academy) |
-| **Accessibility in ArcGIS: Inclusive Web Mapping & Data Visualization (Esri Academy)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/accessibility-in-arcgis-inclusive-web-mapping-data-visualization-esri-academy) |
 | **ArcGIS Experience Builder: AI-Assisted Web Development & Widget Customization (Esri Academy)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/arcgis-experience-builder-ai-assisted-web-development-widget-customization-esri-academy) |
 | **Python for Everyone: Automating GIS & Spatial Data Workflows (Esri Academy)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/python-for-everyone-automating-gis-spatial-data-workflows-esri-academy) |
 | **ArcGIS Online Basics: Cloud GIS & Geospatial Software Publishing (Esri Academy)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/arcgis-online-basics-cloud-gis-geospatial-software-publishing-esri-academy) |
@@ -236,6 +235,7 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Build and Ship Data-Driven Apps Using Microsoft Fabric Apps** | Microsoft Learn | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/microsoft-learn-build-and-ship-data-driven-apps-using-microsoft-fabric-apps) |
 | **Explore Microsoft Graph API Scenarios for ASP.NET Core** | Microsoft Learn | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/microsoft-learn-explore-microsoft-graph-api-scenarios-for-asp-net-core) |
 | **Manage Local Files & Async JSON Backups in C# (.NET)** | Microsoft Learn | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/microsoft-learn-manage-local-files-async-json-backups-in-c-net) |
+| **Manage Azure Cosmos DB for NoSQL Using DevOps Practices** | Microsoft Learn | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/microsoft-learn-manage-azure-cosmos-db-for-nosql-using-devops-practices) |
 
 ### 🌐 Consultancies & Research Positions
 
