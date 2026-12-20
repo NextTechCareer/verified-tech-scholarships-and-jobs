@@ -28,6 +28,9 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
+| **Postdoctoral Fellowship in 2D Quantum Light Sources & Nanofabrication (SINPHONI)** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/postdoctoral-fellowship-in-2d-quantum-light-sources-nanofabrication-sinphoni-tu-delft) |
+| **PhD Fellowship in Systems Security, Rust Binary Analysis & Memory Safety** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/phd-fellowship-in-systems-security-rust-binary-analysis-memory-safety-tu-delft) |
+| **PhD Fellowship in Distributed Sensor Fusion & Bayesian AI** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/phd-fellowship-in-distributed-sensor-fusion-bayesian-ai-tu-delft) |
 | **CYBERUS Erasmus Mundus Master Scholarship in Cybersecurity** | CYBERUS Consortium | Scholarship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cyberus-consortium-cyberus-erasmus-mundus-master-scholarship-in-cybersecurity) |
 | **Postdoctoral Fellowship in Cryo-CMOS Quantum IC Modeling (QuTech)** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoctoral-fellowship-in-cryo-cmos-quantum-ic-modeling-qutech) |
 | **PhD Fellowship in Robotics World Models & AI Control (EU SHIFT)** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-robotics-world-models-ai-control-eu-shift) |
@@ -38,17 +41,55 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **PhD Fellowship in Multi-Agent AI & Decentralized Decision Systems** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-multi-agent-ai-decentralized-decision-systems) |
 | **PhD Fellowships in AI & Cyber Security for Digital Power Grids** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowships-in-ai-cyber-security-for-digital-power-grids) |
 | **PhD Fellowship in Energy Data Engineering & Digital Twins** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-energy-data-engineering-digital-twins) |
-| **PhD Fellowship in Optical Metrology & Photonics (Python)** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-optical-metrology-photonics-python) |
-| **PhD Fellowship in Cryo-CMOS Quantum Computer Interfaces (QuTech)** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-cryo-cmos-quantum-computer-interfaces-qutech) |
-| **PhD Fellowship in Multi-Agent AI Systems & Digital Twins** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-multi-agent-ai-systems-digital-twins) |
-| **Postdoctoral Fellowship in Machine Learning & Telecommunications for Battery Resilience** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoctoral-fellowship-in-machine-learning-telecommunications) |
-| **PhD Fellowship in AI-Supported Engineering Education & Compiler Learning** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-ai-supported-engineering-education-compiler) |
-| **Two PhD Fellowships in Power System Resilience to Cyber Attacks Using AI** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-two-phd-fellowships-in-power-system-resilience-to-cyber-attacks) |
 
 ### 💼 Software Engineering & Tech Jobs
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
+| **Director, Partner Solutions Architecture (APAC)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-director-partner-solutions-architecture-apac) |
+| **Senior Fullstack Software Engineer** | Internationalization Infrastructure | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-fullstack-software-engineer-internationalization) |
+| **Engineering Manager, Collaboration Engineering (StripeOS)** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/engineering-manager-collaboration-engineering-stripeos) |
+| **Senior Software Engineer, Atlas Clusters (NYC / SF)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-software-engineer-atlas-clusters-nyc-sf) |
+| **Software Engineer II, Backend (Toronto)** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-software-engineer-ii-backend-toronto) |
+| **Sr. Manager, Field Engineering** | CustomerLake (Germany) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-customerlake-germany) |
+| **Sr. Software Engineer, Backend (Toronto)** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-sr-software-engineer-backend-toronto) |
+| **Sr. Manager, Field Engineering** | CustomerLake (Amsterdam) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-customerlake-amsterdam) |
+| **Sr. Manager, Field Engineering** | CustomerLake (London) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-customerlake-london) |
+| **Sr. Manager, Field Engineering** | CustomerLake (Paris) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-customerlake-paris) |
+| **Sr. Solutions Engineer** | Databricks Emerging Enterprise | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/sr-solutions-engineer-databricks-emerging-enterprise) |
+| **Sr. Specialist Solutions Architect** | Data Engineering & Warehousing (UAE) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-specialist-solutions-architect-data-engineering-warehousing) |
+| **Business Systems Engineer, ProServ Operations** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-business-systems-engineer-proserv-operations) |
+| **Staff Software Engineer, Transactional Databases** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-staff-software-engineer-transactional-databases) |
+| **Senior Technical Services Engineer, FedRamp Migration Factory** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-technical-services-engineer-fedramp-migration-factory) |
+| **Technical Services Engineer** | Named Accounts (India) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-technical-services-engineer-named-accounts-india) |
+| **Sr. Forward Deployed Engineer** | Toronto | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-forward-deployed-engineer-toronto) |
+| **Backend Software Engineer** | Response Ops (Spain) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-backend-software-engineer-response-ops-spain) |
+| **Software Engineer II** | Kibana Platform Security (Greece) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-greece) |
+| **Software Engineer II** | Kibana Platform Security (UK) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-uk) |
+| **Backend Software Engineer** | Response Ops (Greece) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-backend-software-engineer-response-ops-greece) |
+| **Software Engineer II** | Kibana Platform Security (Spain) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-spain) |
+| **Backend Software Engineer** | Response Ops (Portugal) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-backend-software-engineer-response-ops-portugal) |
+| **Software Engineer II** | Kibana Platform Security (Portugal) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-portugal) |
+| **Manager, Engineering** | Atlas Search (Dublin) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-engineering-atlas-search-dublin) |
+| **IT Helpdesk Specialist II** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-it-helpdesk-specialist-ii) |
+| **Principal Customer Architect** | Strategic Accounts (Post-Sales) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-principal-customer-architect-strategic-accounts-post-sales) |
+| **Senior Manager, Consulting (Observability & Security Practice Lead)** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-manager-consulting-observability-security-practice-lead) |
+| **Solutions Architect (Distributed Cloud & AI Data Systems)** | Singapore | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-solutions-architect-distributed-cloud-ai-data-systems-singapore) |
+| **Head of Specialist Solutions Architecture, Revenue Suite (Billing)** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-head-of-specialist-solutions-architecture-revenue-suite-billing) |
+| **Implementation Specialist, GTM Accelerate (French Speaking)** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-implementation-specialist-gtm-accelerate-french-speaking) |
+| **Solutions Architect** | Toronto, Canada | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-solutions-architect-toronto-canada) |
+| **Specialist Solutions Architect, Payments (OCS)** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-specialist-solutions-architect-payments-ocs) |
+| **Electronics & RF Hardware Technician (PCB Design & Test, PS Complex)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/electronics-rf-hardware-technician-pcb-design-test-ps-complex-cern) |
+| **Junior Automation & Controls Engineer (Python, PLCs, HIL & CI/CD)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/junior-automation-controls-engineer-python-plcs-hil-ci-cd-cern) |
+| **Corporate Applications Senior Specialist (.NET/C#, Azure CI/CD & SQL, FG IV)** | EUI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-university-institute-corporate-applications-senior-specialist-net-c-azure-ci-cd-sql-fg) |
+| **Information Systems Assistant (Linux Servers, Networks & Security, G-5)** | UN MONUSCO | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-systems-assistant-linux-servers-networks-security-g-5) |
+| **Information Management Officer (Data Analytics, SQL/Python & eDiscovery, P-3)** | UN IIMP | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-management-officer-data-analytics-sql-python) |
+| **Information Systems Officer (ASYCUDA Temporary P-3)** | UNCTAD Lusaka | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-systems-officer-asycuda-temporary-p-3-unctad-lusaka) |
+| **Senior Data Science Assistant (AI/ML, Python & SQL, G-7)** | UN DOS | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-senior-data-science-assistant-ai-ml-python-sql-g-7-un-dos) |
+| **Information Systems Officer (ASYCUDA Java/Oracle/Linux, P-3)** | UNCTAD | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-systems-officer-asycuda-java-oracle-linux-p-3-unctad) |
+| **Assistant Data Analyst** | Monitoring Information Systems (NO-A) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-assistant-data-analyst-monitoring-information-systems-no-a-un) |
+| **Senior Associate, Cybersecurity & AI Anti-Cybercrime Platforms (C4C)** | World Economic Forum | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/senior-associate-cybersecurity-ai-anti-cybercrime-platforms-c4c-world-economic-forum) |
+| **Cyber Security Officer (P-3)** | Incident Response, Threat Detection & SecOps | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-cyber-security-officer-p-3-incident-response-threat-detection) |
 | **Manager, Solutions Architecture — Bengaluru** | MongoDB | job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-solutions-architecture-bengaluru) |
 | **Manager, Solutions Architecture — Gurugram** | MongoDB | job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-solutions-architecture-gurugram) |
 | **Manager, Solutions Architecture — Singapore** | MongoDB | job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-solutions-architecture-singapore) |
@@ -111,68 +152,28 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Control System & PLC/SCADA Automation Engineer (CMS CO2 Cooling)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-control-system-plc-scada-automation-engineer-cms-co2-cooling) |
 | **Software Engineer (Java, Spring Boot, React & AI-Assisted Dev)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-software-engineer-java-spring-boot-react-ai-assisted-dev) |
 | **Domain Lead, Digital Transformation & EdTech Strategy** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-domain-lead-digital-transformation-edtech-strategy) |
-| **Software Engineer, Education Robotics (MIRTE Platform)** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-software-engineer-education-robotics-mirte-platform) |
-| **Senior Product Manager, Privacy-Centric Measurement (EPD Ads)** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-senior-product-manager-privacy-centric-measurement-epd-ads) |
-| **Senior Product Manager, Marketing AI (Agentic Layer** | Dublin) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-product-manager-marketing-ai-agentic-layer-dublin) |
-| **Senior Product Manager, Technical Services Engineering** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-product-manager-technical-services-engineering) |
-| **Senior Sales Compensation Engineer (Bengaluru / Gurugram)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-sales-compensation-engineer-bengaluru-gurugram) |
-| **Senior Developer Advocate (New York City)** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-developer-advocate-new-york-city) |
-| **Senior Developer Advocate (Sao Paulo, Brazil)** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-developer-advocate-sao-paulo-brazil) |
-| **Senior Director of Product Management, Endpoint Security & XDR (Canada)** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-director-of-product-management-endpoint-security-xdr) |
-| **Senior Director of Product Management, Endpoint Security & XDR (US)** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-director-of-product-management-endpoint-security-xdr-us) |
-| **Technical Project Manager (5G & 6G Wireless Testbed)** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-technical-project-manager-5g-6g-wireless-testbed) |
-| **Design Engineer, Educational Robotics (MIRTE Platform)** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-design-engineer-educational-robotics-mirte-platform) |
-| **Sr. Technical Program Manager, Ads Delivery Infrastructure** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-sr-technical-program-manager-ads-delivery-infrastructure) |
-| **Staff Technical Program Manager, AI Governance & Compliance** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-technical-program-manager-ai-governance-compliance) |
-| **Activations Specialist, Bridge (API Integration)** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-activations-specialist-bridge-api-integration) |
-| **Staff Technical Program Manager, Data Engineering** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-technical-program-manager-data-engineering) |
-| **Staff Technical Program Manager, Security (US Remote)** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-staff-technical-program-manager-security-us-remote) |
-| **Technical Program Manager II (Infrastructure Capacity)** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-technical-program-manager-ii-infrastructure-capacity) |
-| **AI Solutions Program Manager, Finance** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-ai-solutions-program-manager-finance) |
-| **AI Transformation Lead (Forward Deployed AI Builder)** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-ai-transformation-lead-forward-deployed-ai-builder) |
-| **Business Operations (API & Blockchain Support** | San Francisco) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-business-operations-api-blockchain-support-san-francisco) |
-| **Delivery Solutions Architect (Tokyo)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-delivery-solutions-architect-tokyo) |
-| **Global Head of Partner Solutions Architecture** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-global-head-of-partner-solutions-architecture) |
-| **Solutions Architect (Germany)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-solutions-architect-germany) |
-| **Security Engineer, New Grad (Dublin)** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-security-engineer-new-grad-dublin) |
-| **IT Manager** | Infrastructure Engineer | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mace-it-manager-infrastructure-engineer) |
-| **Manager II, Engineering (Singapore)** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-manager-ii-engineering-singapore) |
-| **Manager II, Engineering** | Ads Measurement | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-manager-ii-engineering-ads-measurement) |
-| **Director, Analytics COE (Gurugram)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-director-analytics-coe-gurugram) |
-| **Customer Architect Observability** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-customer-architect-observability) |
-| **Director, Analytics COE (Bengaluru)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-director-analytics-coe-bengaluru) |
-| **Manager, Engineering** | Tech Foundations | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-manager-engineering-tech-foundations) |
-| **Lecturer in Computer Engineering (Saudi Nationals)** | KFUPM | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/kfupm-lecturer-in-computer-engineering-saudi-nationals) |
-| **Observability Specialist Solutions Architect (Barcelona, Spain)** | Elastic | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-observability-specialist-solutions-architect-barcelona-spain) |
-| **Principal Software Engineer** | Search Infra (EMEA Remote) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-principal-software-engineer-search-infra-emea-remote) |
-| **Manager, Product Management** | Atlas Clusters Infrastructure (US) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-product-management-atlas-clusters-infrastructure-us) |
-| **Manager, Specialist Solutions Architecture** | Search & AI (NYC) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-specialist-solutions-architecture-search-ai-nyc) |
-| **Senior Manager, Customer Architecture** | MidMarket US (Remote) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-senior-manager-customer-architecture-midmarket-us-remote) |
-| **Senior Software Engineer** | Content Quality & Trust Systems (Dublin) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-senior-software-engineer-content-quality-trust-systems-dublin) |
-| **Staff Data Scientist, Marketplace Intelligence & Forecasting (US Remote)** | Airbnb | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-staff-data-scientist-marketplace-intelligence-forecasting-us) |
-| **Senior Software Engineer, Identity & Access Management** | FedRAMP (NYC) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-software-engineer-identity-access-management-fedramp-nyc) |
-| **Senior Solutions Architect** | APAC Enterprise (Mumbai) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-solutions-architect-apac-enterprise-mumbai) |
-| **Senior Solutions Architect** | APAC Enterprise (Bengaluru) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-solutions-architect-apac-enterprise-bengaluru) |
-| **Senior Solutions Architect (Columbus, Ohio)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-solutions-architect-columbus-ohio) |
-| **AI Engineer** | Forward Deployed Engineering (US Remote) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-ai-engineer-forward-deployed-engineering-us-remote) |
-| **Senior Solutions Architect** | Search & AI Specialist (Barcelona) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-solutions-architect-search-ai-specialist-barcelona) |
-| **Senior Solutions Architect** | Thai Speaking (Malaysia) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-solutions-architect-thai-speaking-malaysia) |
-| **Global Head of Specialist Solutions Architecture, Money Management (US)** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-global-head-of-specialist-solutions-architecture-money-management) |
-| **Solutions Architect** | Global Enterprise COE (Hyderabad) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-solutions-architect-global-enterprise-coe-hyderabad) |
-| **Deployment Strategist** | Forward Deployed Engineering (London) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-deployment-strategist-forward-deployed-engineering-london) |
-| **Solutions Architect** | Global Enterprise COE (Bengaluru) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-solutions-architect-global-enterprise-coe-bengaluru) |
-| **Solutions Architect** | Dutch Speaking (Barcelona) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-solutions-architect-dutch-speaking-barcelona) |
-| **Director, Field Engineering** | CustomerLake AMER (United States) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-director-field-engineering-customerlake-amer-united-states) |
-| **Forward Deployed Software & AI Engineer (London)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-forward-deployed-software-ai-engineer-london) |
-| **Forward Deployed Engineer (Montréal, Canada)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-forward-deployed-engineer-montr-al-canada) |
-| **IT Support & Systems Automation Engineer (New York)** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-it-support-systems-automation-engineer-new-york) |
-| **Forward Deployed Engineer (Toronto, Canada)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-forward-deployed-engineer-toronto-canada) |
-| **Staff Program Manager, Security GRC & Control Automation (US)** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-staff-program-manager-security-grc-control-automation-us) |
 
 ### 📜 Free Tech Trainings & Certification Vouchers
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
+| **DevOps Foundations for the Transition to Agentic DevOps** | Microsoft Learn | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/microsoft-learn-devops-foundations-for-the-transition-to-agentic-devops) |
+| **Collecting & Visualizing Mobile Field Data with ArcGIS QuickCapture** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-collecting-visualizing-mobile-field-data-with-arcgis-quickcapture) |
+| **Spatial Data Analysis, Charts & Reports in ArcGIS Pro** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-spatial-data-analysis-charts-reports-in-arcgis-pro) |
+| **Splitting Parcels in a Parcel Fabric Using ArcGIS Pro** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-splitting-parcels-in-a-parcel-fabric-using-arcgis-pro) |
+| **Suitability Analysis Modeling for Urban Infrastructure in ArcGIS Pro** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-suitability-analysis-modeling-for-urban-infrastructure-in-arcgis) |
+| **Performing a Hydrological Analysis Using ArcGIS Pro** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-performing-a-hydrological-analysis-using-arcgis-pro) |
+| **Performing Change Detection Using Raster Functions in ArcGIS Pro** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-performing-change-detection-using-raster-functions-in-arcgis-pro) |
+| **Statistical GIS Mapping & Analysis with ArcGIS Pro & Spatial Analyst** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-statistical-gis-mapping-analysis-with-arcgis-pro-spatial-analyst) |
+| **Creating an Underground 3D Scene in ArcGIS Online Scene Viewer** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-creating-an-underground-3d-scene-in-arcgis-online-scene-viewer) |
+| **Building an App in ArcGIS Online with ArcGIS Arcade & Instant Apps** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-building-an-app-in-arcgis-online-with-arcgis-arcade-instant-apps) |
+| **Creating a Timeline in ArcGIS AllSource (Temporal Event Analysis)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-creating-a-timeline-in-arcgis-allsource-temporal-event-analysis) |
+| **Measuring Land-Cover Change Using ArcGIS Pro & Image Analyst** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-measuring-land-cover-change-using-arcgis-pro-image-analyst) |
+| **Calculate Rates Using ArcGIS Pro (Spatial Crash Analytics)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-calculate-rates-using-arcgis-pro-spatial-crash-analytics) |
+| **Creating a Link Chart in ArcGIS AllSource (Geospatial Graph Analysis)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-creating-a-link-chart-in-arcgis-allsource-geospatial-graph) |
+| **Dividing Parcels in a Parcel Fabric Using ArcGIS Pro** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-dividing-parcels-in-a-parcel-fabric-using-arcgis-pro) |
+| **Migrating to ArcGIS Pro (2D/3D/4D GIS Workflows)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-migrating-to-arcgis-pro-2d-3d-4d-gis-workflows) |
+| **Getting Started with Site Scan for ArcGIS (Drone Photogrammetry)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-getting-started-with-site-scan-for-arcgis-drone-photogrammetry) |
 | **Microsoft Certified: DevOps Engineer Expert** | Microsoft Learn | Certification | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/microsoft-learn-microsoft-certified-devops-engineer-expert) |
 | **3D Point Cloud, DEM & LOD2 Building Modeling in ArcGIS Pro** | Esri Academy | TRAINING | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-3d-point-cloud-dem-lod2-building-modeling-in-arcgis-pro) |
 | **Enterprise Knowledge Graph Analysis & Problem Solving with ArcGIS Pro** | Esri Academy | TRAINING | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-enterprise-knowledge-graph-analysis-problem-solving-with-arcgis) |
@@ -231,13 +232,17 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Govern & Protect Sensitive Information in the Age of AI (Microsoft Purview)** | Microsoft Learn | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/microsoft-learn-govern-protect-sensitive-information-in-the-age-of-ai-microsoft) |
 | **Introduction to Building AI Agents (Microsoft Foundry & Copilot Studio)** | Microsoft Learn | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/microsoft-learn-introduction-to-building-ai-agents-microsoft-foundry-copilot) |
 | **AI Concepts for Developers and Technology Professionals (Microsoft Learn)** | Microsoft Learn | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/ai-concepts-for-developers-and-technology-professionals-microsoft-learn) |
-| **AI and Emerging Technologies for Public Sector Leaders (Maputo)** | ITU Academy | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/itu-academy-ai-and-emerging-technologies-for-public-sector-leaders-maputo) |
-| **Justice, Tech & Youth Innovation Challenge (Doha)** | UNITAR | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unitar-justice-tech-youth-innovation-challenge-doha) |
-| **Computational Science and Engineering I (AI & ML Track)** | MIT OpenCourseWare | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mit-opencourseware-computational-science-and-engineering-i-ai-ml-track) |
-| **Principles of Discrete Applied Mathematics (18.310)** | MIT OpenCourseWare | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mit-opencourseware-principles-of-discrete-applied-mathematics-18-310) |
-| **Parallel Computing with Julia (18.337J)** | MIT OpenCourseWare | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mit-opencourseware-parallel-computing-with-julia-18-337j) |
-| **Quantum Computation (18.435J)** | MIT OpenCourseWare | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mit-opencourseware-quantum-computation-18-435j) |
-| **Statistical Learning Theory (18.465)** | MIT OpenCourseWare | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mit-opencourseware-statistical-learning-theory-18-465) |
+
+### 🌐 Consultancies & Research Positions
+
+| Opportunity | Organization | Type | Apply Link |
+| :--- | :--- | :--- | :--- |
+| **Senior Geospatial Data & Remote Sensing ML Consultant (Maldives CAT Model)** | UNDRR | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-senior-geospatial-data-remote-sensing-ml-consultant-maldives-cat) |
+| **Local Software Consultant** | Python/Django & PostgreSQL Systems (SIMAGAH) | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-local-software-consultant-python-django-postgresql-systems) |
+| **Full-Stack Web Developer (.NET / C# / SQL Server, IICA-1)** | UNOPS | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/full-stack-web-developer-net-c-sql-server-iica-1-unops) |
+| **International Software Consultant (Open edX XBlock & Google Earth Engine Integration)** | UN-SPIDER | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-international-software-consultant-open-edx-xblock-google-earth) |
+| **International Technical Consultant (Python & Google Earth Engine Urban Heat Labs)** | UN-SPIDER | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-international-technical-consultant-python-google-earth-engine) |
+| **ICT Specialist** | Core Systems & Cloud Solutions Architect (IICA-2) | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/ict-specialist-core-systems-cloud-solutions-architect-iica-2-unops) |
 
 <!-- OPPORTUNITIES:END -->
 
