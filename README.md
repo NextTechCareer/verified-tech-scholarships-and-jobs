@@ -41,6 +41,9 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **PhD Fellowship in Multi-Agent AI & Decentralized Decision Systems** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-multi-agent-ai-decentralized-decision-systems) |
 | **PhD Fellowships in AI & Cyber Security for Digital Power Grids** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowships-in-ai-cyber-security-for-digital-power-grids) |
 | **PhD Fellowship in Energy Data Engineering & Digital Twins** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-energy-data-engineering-digital-twins) |
+| **PhD Fellowship in Optical Metrology & Photonics (Python)** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-optical-metrology-photonics-python) |
+| **PhD Fellowship in Cryo-CMOS Quantum Computer Interfaces (QuTech)** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-cryo-cmos-quantum-computer-interfaces-qutech) |
+| **PhD Fellowship in Multi-Agent AI Systems & Digital Twins** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-phd-fellowship-in-multi-agent-ai-systems-digital-twins) |
 
 ### 💼 Software Engineering & Tech Jobs
 
@@ -137,10 +140,7 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Applied Physicist** | ATLAS Tier-0 Large-Scale Computing & Data Operations | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-applied-physicist-atlas-tier-0-large-scale-computing-data) |
 | **Postdoc Researcher: Spaceborne Radar Data Analysis & Numerical Simulation** | TU Delft | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-postdoc-researcher-spaceborne-radar-data-analysis-numerical) |
 | **Linked Data Software Engineer (Python, FastAPI, RDF/OWL)** | TU Delft | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-linked-data-software-engineer-python-fastapi-rdf-owl) |
-| **Database Services Expert Consultant (Microsoft SQL Server & Azure Data Factory)** | IAEA | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/iaea-database-services-expert-consultant-microsoft-sql-server-azure) |
 | **Service Management Officer** | Software Asset Management (SAM / ITAM) Lead | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-group-service-management-officer-software-asset-management-sam-itam) |
-| **Senior GRACE App Developer & Geospatial Software Consultant** | United Nations | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-senior-grace-app-developer-geospatial-software-consultant) |
-| **Associate Information Systems Officer, NOB (Field Technology Section)** | United Nations | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-associate-information-systems-officer-nob-field-technology) |
 | **Policy Officer** | Information Technology, Accessibility & Safer Internet (European Commission) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/policy-officer-information-technology-accessibility-safer-internet-european-commission) |
 | **Project Officer** | Secure Digital Systems (Information Technology, European Commission) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/project-officer-secure-digital-systems-information-technology-european-commission) |
 | **Software Engineer 2, Atlas Growth Partner Integrations** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-software-engineer-2-atlas-growth-partner-integrations) |
@@ -148,10 +148,10 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Information Technology Systems & HelpDesk Lead (G6, Nairobi)** | United Nations | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-technology-systems-helpdesk-lead-g6-nairobi) |
 | **Data Analytics & BI Analyst (Looker Studio, Power BI & SQL)** | Mace Group | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mace-group-data-analytics-bi-analyst-looker-studio-power-bi-sql) |
 | **Research Engineer** | Scientific Computing & Research Software | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-research-engineer-scientific-computing-research-software) |
-| **CMMS & Predictive AI Data Engineer (Cryogenics)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-cmms-predictive-ai-data-engineer-cryogenics) |
 | **Control System & PLC/SCADA Automation Engineer (CMS CO2 Cooling)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-control-system-plc-scada-automation-engineer-cms-co2-cooling) |
 | **Software Engineer (Java, Spring Boot, React & AI-Assisted Dev)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-software-engineer-java-spring-boot-react-ai-assisted-dev) |
 | **Domain Lead, Digital Transformation & EdTech Strategy** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-domain-lead-digital-transformation-edtech-strategy) |
+| **Software Engineer, Education Robotics (MIRTE Platform)** | TU Delft | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/tu-delft-software-engineer-education-robotics-mirte-platform) |
 
 ### 📜 Free Tech Trainings & Certification Vouchers
 
