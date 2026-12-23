@@ -39,7 +39,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Senior Technical Project Manager, Cloud & AI Services (US)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-technical-project-manager-cloud-ai-services-us) |
 | **Senior Technical Project Manager, Cloud & AI Services (Canada)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-technical-project-manager-cloud-ai-services-canada) |
 | **Technical Program Manager, Data & AI Delivery (Australia)** | Databricks | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-technical-program-manager-data-ai-delivery-australia) |
-| **Information Management Officer (DHIS2, Kobo Toolbox & ActivityInfo)** | UNICEF (via United Nations Volunteers) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unicef-via-united-nations-information-management-officer-dhis2-kobo-toolbox-activityinfo) |
 | **FPGA Firmware & Digital Electronics Engineer (LHC Beam Systems)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/cern-fpga-firmware-digital-electronics-engineer-lhc-beam-systems) |
 | **Information Management Analyst (IMS Databases & Dashboards, NO-A)** | UNFPA | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unfpa-information-management-analyst-ims-databases-dashboards-no-a) |
 | **Information Management Associate (ActivityInfo & Power BI)** | UNHCR | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unhcr-information-management-associate-activityinfo-power-bi) |
@@ -165,6 +164,8 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Senior Solutions Architect** | Enterprise Cloud & Data Platforms (Melbourne) | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-solutions-architect-enterprise-cloud-data-platforms) |
 | **Senior Solutions Architect** | Distributed Cloud & AI Systems (Sydney) | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-solutions-architect-distributed-cloud-ai-systems-sydney) |
 | **Senior Solutions Architect** | Agentic App Modernization (APAC) | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-solutions-architect-agentic-app-modernization-apac) |
+| **Solutions Architect** | Distributed Data & AI Platforms (Bengaluru) | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-solutions-architect-distributed-data-ai-platforms-bengaluru) |
+| **Sr. Forward Deployed Engineer (Data & AI Platforms** | Stockholm) | JOB | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-forward-deployed-engineer-data-ai-platforms-stockholm) |
 
 ### 📜 Free Tech Trainings & Certification Vouchers
 
@@ -239,7 +240,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Consultancy: Arab Digital Inclusion Platform (ADIP) & Interactive Web Tools** | UN Economic and Social Commission for Western Asia (ESCWA) | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/un-economic-and-social-commission-consultancy-arab-digital-inclusion-platform-adip-interactive-web) |
 | **Senior Geospatial Data & Remote Sensing ML Consultant (Maldives CAT Model)** | UNDRR | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-senior-geospatial-data-remote-sensing-ml-consultant-maldives-cat) |
 | **Local Software Consultant** | Python/Django & PostgreSQL Systems (SIMAGAH) | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-local-software-consultant-python-django-postgresql-systems) |
-| **Full-Stack Web Developer (.NET / C# / SQL Server, IICA-1)** | UNOPS | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/full-stack-web-developer-net-c-sql-server-iica-1-unops) |
 | **International Software Consultant (Open edX XBlock & Google Earth Engine Integration)** | UN-SPIDER | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-international-software-consultant-open-edx-xblock-google-earth) |
 | **International Technical Consultant (Python & Google Earth Engine Urban Heat Labs)** | UN-SPIDER | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-international-technical-consultant-python-google-earth-engine) |
 | **ICT Specialist** | Core Systems & Cloud Solutions Architect (IICA-2) | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/ict-specialist-core-systems-cloud-solutions-architect-iica-2-unops) |
