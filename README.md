@@ -59,7 +59,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Internship** | Digital Public Goods (Oky, RapidPro & AI, UNICEF Spain) | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/internship-digital-public-goods-oky-rapidpro-ai-unicef-spain) |
 | **Digital Impact Associate** | ICT & Cybersecurity (G-6, UNICEF Mozambique) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/digital-impact-associate-ict-cybersecurity-g-6-unicef-mozambique) |
 | **Digital Impact Officer** | Process Automation & AI (NO-2, UNICEF GSSC) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/digital-impact-officer-process-automation-ai-no-2-unicef-gssc) |
-| **Senior Digital Impact Associate (G-7 ICT Systems, UNICEF Sri Lanka)** | UNICEF | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/senior-digital-impact-associate-g-7-ict-systems-unicef-sri-lanka) |
 | **Digital Impact Manager (P-4 ICT Lead, UNICEF Ukraine)** | UNICEF | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/digital-impact-manager-p-4-ict-lead-unicef-ukraine) |
 | **Capacity Development Platform Consultant (Moodle / PHP / Ubuntu, UNICEF)** | UNICEF | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/capacity-development-platform-consultant-moodle-php-ubuntu-unicef) |
 | **Postdoc Researcher** | Analog & Mixed-Signal IC Design (TU Delft) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/postdoc-researcher-analog-mixed-signal-ic-design-tu-delft) |
@@ -161,13 +160,13 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Electronics & RF Hardware Technician (PCB Design & Test, PS Complex)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/electronics-rf-hardware-technician-pcb-design-test-ps-complex-cern) |
 | **Junior Automation & Controls Engineer (Python, PLCs, HIL & CI/CD)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/junior-automation-controls-engineer-python-plcs-hil-ci-cd-cern) |
 | **Corporate Applications Senior Specialist (.NET/C#, Azure CI/CD & SQL, FG IV)** | EUI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-university-institute-corporate-applications-senior-specialist-net-c-azure-ci-cd-sql-fg) |
-| **Information Systems Assistant (Linux Servers, Networks & Security, G-5)** | UN MONUSCO | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-systems-assistant-linux-servers-networks-security-g-5) |
 | **Information Management Officer (Data Analytics, SQL/Python & eDiscovery, P-3)** | UN IIMP | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-management-officer-data-analytics-sql-python) |
 | **Information Systems Officer (ASYCUDA Temporary P-3)** | UNCTAD Lusaka | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-systems-officer-asycuda-temporary-p-3-unctad-lusaka) |
 | **Senior Data Science Assistant (AI/ML, Python & SQL, G-7)** | UN DOS | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-senior-data-science-assistant-ai-ml-python-sql-g-7-un-dos) |
 | **Information Systems Officer (ASYCUDA Java/Oracle/Linux, P-3)** | UNCTAD | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-systems-officer-asycuda-java-oracle-linux-p-3-unctad) |
 | **Assistant Data Analyst** | Monitoring Information Systems (NO-A) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-assistant-data-analyst-monitoring-information-systems-no-a-un) |
 | **Senior Associate, Cybersecurity & AI Anti-Cybercrime Platforms (C4C)** | World Economic Forum | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/senior-associate-cybersecurity-ai-anti-cybercrime-platforms-c4c-world-economic-forum) |
+| **Cyber Security Officer (P-3)** | Incident Response, Threat Detection & SecOps | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-cyber-security-officer-p-3-incident-response-threat-detection) |
 
 ### 📜 Free Tech Trainings & Certification Vouchers
 
@@ -238,6 +237,7 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Local Software Consultant** | Python/Django & PostgreSQL Systems (SIMAGAH) | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-local-software-consultant-python-django-postgresql-systems) |
 | **International Software Consultant (Open edX XBlock & Google Earth Engine Integration)** | UN-SPIDER | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-international-software-consultant-open-edx-xblock-google-earth) |
 | **International Technical Consultant (Python & Google Earth Engine Urban Heat Labs)** | UN-SPIDER | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-international-technical-consultant-python-google-earth-engine) |
+| **ICT Specialist** | Core Systems & Cloud Solutions Architect (IICA-2) | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/ict-specialist-core-systems-cloud-solutions-architect-iica-2-unops) |
 
 <!-- OPPORTUNITIES:END -->
 
