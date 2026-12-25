@@ -24,6 +24,12 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 
 <!-- OPPORTUNITIES:START -->
 
+### 🎓 Computer Science Scholarships & Fellowships
+
+| Opportunity | Organization | Type | Apply Link |
+| :--- | :--- | :--- | :--- |
+| **Postdoctoral Fellowship in 2D Quantum Light Sources & Nanofabrication (SINPHONI)** | TU Delft | Fellowship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/postdoctoral-fellowship-in-2d-quantum-light-sources-nanofabrication-sinphoni-tu-delft) |
+
 ### 💼 Software Engineering & Tech Jobs
 
 | Opportunity | Organization | Type | Apply Link |
@@ -161,7 +167,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Junior Automation & Controls Engineer (Python, PLCs, HIL & CI/CD)** | CERN | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/junior-automation-controls-engineer-python-plcs-hil-ci-cd-cern) |
 | **Corporate Applications Senior Specialist (.NET/C#, Azure CI/CD & SQL, FG IV)** | EUI | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-university-institute-corporate-applications-senior-specialist-net-c-azure-ci-cd-sql-fg) |
 | **Information Management Officer (Data Analytics, SQL/Python & eDiscovery, P-3)** | UN IIMP | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-management-officer-data-analytics-sql-python) |
-| **Information Systems Officer (ASYCUDA Temporary P-3)** | UNCTAD Lusaka | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-systems-officer-asycuda-temporary-p-3-unctad-lusaka) |
 | **Senior Data Science Assistant (AI/ML, Python & SQL, G-7)** | UN DOS | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-senior-data-science-assistant-ai-ml-python-sql-g-7-un-dos) |
 | **Information Systems Officer (ASYCUDA Java/Oracle/Linux, P-3)** | UNCTAD | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-information-systems-officer-asycuda-java-oracle-linux-p-3-unctad) |
 | **Assistant Data Analyst** | Monitoring Information Systems (NO-A) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-assistant-data-analyst-monitoring-information-systems-no-a-un) |
