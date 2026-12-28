@@ -169,6 +169,7 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Software Engineer II** | Kibana Platform Security (Portugal) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-portugal) |
 | **Manager, Engineering** | Atlas Search (Dublin) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-engineering-atlas-search-dublin) |
 | **IT Helpdesk Specialist II** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-it-helpdesk-specialist-ii) |
+| **Principal Customer Architect** | Strategic Accounts (Post-Sales) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-principal-customer-architect-strategic-accounts-post-sales) |
 
 ### 📜 Free Tech Trainings & Certification Vouchers
 
@@ -232,12 +233,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Dividing Parcels in a Parcel Fabric Using ArcGIS Pro** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-dividing-parcels-in-a-parcel-fabric-using-arcgis-pro) |
 | **Migrating to ArcGIS Pro (2D/3D/4D GIS Workflows)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-migrating-to-arcgis-pro-2d-3d-4d-gis-workflows) |
 | **Getting Started with Site Scan for ArcGIS (Drone Photogrammetry)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-getting-started-with-site-scan-for-arcgis-drone-photogrammetry) |
-
-### 🌐 Consultancies & Research Positions
-
-| Opportunity | Organization | Type | Apply Link |
-| :--- | :--- | :--- | :--- |
-| **Consultancy: Arab Digital Inclusion Platform (ADIP) & Interactive Web Tools** | UN Economic and Social Commission for Western Asia (ESCWA) | Consultancy | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/un-economic-and-social-commission-consultancy-arab-digital-inclusion-platform-adip-interactive-web) |
 
 <!-- OPPORTUNITIES:END -->
 
