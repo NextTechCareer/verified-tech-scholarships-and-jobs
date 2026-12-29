@@ -66,7 +66,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **ICT Assistant** | Field Networks & HF/VHF Telecoms (UNV Specialist, UNHCR Niger) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unhcr-via-unv-ict-assistant-field-networks-hf-vhf-telecoms-unv-specialist-unhcr) |
 | **Database Management Officer (UNV Specialist, UN Women Senegal)** | UN Women (via UNV) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/un-women-via-unv-database-management-officer-unv-specialist-un-women-senegal) |
 | **Information Management Officer** | WASH Cluster & GIS (NO-2, UNICEF Sudan) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/information-management-officer-wash-cluster-gis-no-2-unicef-sudan) |
-| **Health Management Information & Digital Health Systems Consultant (OpenMRS / DHIS2, UNICEF)** | UNICEF | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/health-management-information-digital-health-systems-consultant-openmrs-dhis2-unicef) |
 | **Data Specialist** | Governance Data Analyst (P-4, UNICEF OED) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/data-specialist-governance-data-analyst-p-4-unicef-oed) |
 | **Digital Impact Specialist** | Technology for Development & AI (P-3, UNICEF Viet Nam) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/digital-impact-specialist-technology-for-development-ai-p-3-unicef-viet-nam) |
 | **Internship** | AI & Software Product Assurance (ESA ESTEC) | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-space-agency-esa-internship-ai-software-product-assurance-esa-estec) |
@@ -88,13 +87,9 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **ET Consultant** | Salesforce Architect (Multi-Org CRM, World Bank) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-group-et-consultant-salesforce-architect-multi-org-crm-world-bank) |
 | **Manara WordPress Developer (PHP / JS / REST APIs, UNRWA)** | UNRWA | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/manara-wordpress-developer-php-js-rest-apis-unrwa) |
 | **Network Engineer (P-4, IAEA Safeguards Infrastructure)** | IAEA | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/network-engineer-p-4-iaea-safeguards-infrastructure) |
-| **Telecommunications Assistant (G-6, UN MONUSCO)** | United Nations (MONUSCO) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-monusco-telecommunications-assistant-g-6-un-monusco) |
 | **ET Consultant** | Global Minimum Wage Database (Python / Stata, World Bank) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-group-et-consultant-global-minimum-wage-database-python-stata-world) |
-| **Information Systems Officer (P-3, UN Peacekeeping CPAS)** | United Nations (DPO) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/united-nations-dpo-information-systems-officer-p-3-un-peacekeeping-cpas) |
 | **Data Scientist** | Connectivity Delivery Solutions (UNOPS / UNICEF Giga) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unops-for-unicef-giga-data-scientist-connectivity-delivery-solutions-unops-unicef-giga) |
-| **Senior Information Management Associate** | ACDMS (G-6, IOM) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/iom-un-migration-senior-information-management-associate-acdms-g-6-iom) |
 | **Consultant** | Information Management System (DRM-IMS, IOM) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/iom-un-migration-consultant-information-management-system-drm-ims-iom) |
-| **ICT Officer (Solution Design** | .NET & Azure, UNOPS) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/ict-officer-solution-design-net-azure-unops) |
 | **Information Management & Security Expert (ISA-P3, UNIDO)** | UNIDO | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/information-management-security-expert-isa-p3-unido) |
 | **Senior Technical Project Manager, Cloud & AI Services (US)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-technical-project-manager-cloud-ai-services-us) |
 | **Senior Technical Project Manager, Cloud & AI Services (Canada)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-technical-project-manager-cloud-ai-services-canada) |
@@ -144,40 +139,47 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Telecommunication Systems Engineer** | European Space Agency | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-space-agency-telecommunication-systems-engineer) |
 | **Performance Analysis Software Intern (Sentinel-6 Next Generation)** | European Space Agency | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-space-agency-performance-analysis-software-intern-sentinel-6-next-generation) |
 | **Director, Partner Solutions Architecture (APAC)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-director-partner-solutions-architecture-apac) |
-| **Senior Fullstack Software Engineer** | Internationalization Infrastructure | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/airbnb-senior-fullstack-software-engineer-internationalization) |
-| **Engineering Manager, Collaboration Engineering (StripeOS)** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/engineering-manager-collaboration-engineering-stripeos) |
-| **Senior Software Engineer, Atlas Clusters (NYC / SF)** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-software-engineer-atlas-clusters-nyc-sf) |
-| **Software Engineer II, Backend (Toronto)** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-software-engineer-ii-backend-toronto) |
-| **Sr. Manager, Field Engineering** | CustomerLake (Germany) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-customerlake-germany) |
-| **Sr. Software Engineer, Backend (Toronto)** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-sr-software-engineer-backend-toronto) |
-| **Sr. Manager, Field Engineering** | CustomerLake (Amsterdam) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-customerlake-amsterdam) |
-| **Sr. Manager, Field Engineering** | CustomerLake (London) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-customerlake-london) |
-| **Sr. Manager, Field Engineering** | CustomerLake (Paris) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-manager-field-engineering-customerlake-paris) |
-| **Sr. Solutions Engineer** | Databricks Emerging Enterprise | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/sr-solutions-engineer-databricks-emerging-enterprise) |
-| **Sr. Specialist Solutions Architect** | Data Engineering & Warehousing (UAE) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-specialist-solutions-architect-data-engineering-warehousing) |
-| **Business Systems Engineer, ProServ Operations** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-business-systems-engineer-proserv-operations) |
-| **Staff Software Engineer, Transactional Databases** | Stripe | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/stripe-staff-software-engineer-transactional-databases) |
-| **Senior Technical Services Engineer, FedRamp Migration Factory** | MongoDB | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-senior-technical-services-engineer-fedramp-migration-factory) |
-| **Technical Services Engineer** | Named Accounts (India) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-technical-services-engineer-named-accounts-india) |
-| **Sr. Forward Deployed Engineer** | Toronto | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/databricks-sr-forward-deployed-engineer-toronto) |
-| **Backend Software Engineer** | Response Ops (Spain) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-backend-software-engineer-response-ops-spain) |
-| **Software Engineer II** | Kibana Platform Security (Greece) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-greece) |
-| **Software Engineer II** | Kibana Platform Security (UK) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-uk) |
-| **Backend Software Engineer** | Response Ops (Greece) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-backend-software-engineer-response-ops-greece) |
-| **Software Engineer II** | Kibana Platform Security (Spain) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-spain) |
-| **Backend Software Engineer** | Response Ops (Portugal) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-backend-software-engineer-response-ops-portugal) |
-| **Software Engineer II** | Kibana Platform Security (Portugal) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-portugal) |
-| **Manager, Engineering** | Atlas Search (Dublin) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-engineering-atlas-search-dublin) |
-| **IT Helpdesk Specialist II** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-it-helpdesk-specialist-ii) |
-| **Principal Customer Architect** | Strategic Accounts (Post-Sales) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-principal-customer-architect-strategic-accounts-post-sales) |
 
 ### 📜 Free Tech Trainings & Certification Vouchers
 
 | Opportunity | Organization | Type | Apply Link |
 | :--- | :--- | :--- | :--- |
+| **Environmental Governance: Behavioral Science for Environmental Policy** | UN Environment Programme | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/un-environment-programme-environmental-governance-behavioral-science-for-environmental-pol) |
 | **Simulation tool for carbon pricing in support of NDC implementation** | UNESCAP | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unescap-simulation-tool-for-carbon-pricing-in-support-of-ndc-implementati) |
 | **Frontier ICTs for Sustainable Development for Digital Leaders** | Submodule B: Blockchain | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/apcict-frontier-icts-for-sustainable-development-for-digital-leaders-sub-2) |
 | **Frontier ICTs for Sustainable Development for Digital Leaders** | Submodule A: Artificial Intelligence | Training | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/apcict-frontier-icts-for-sustainable-development-for-digital-leaders-sub) |
+| **PRDV231: Elements of Ethical Leadership** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv231-elements-of-ethical-leadership) |
+| **PRDV230: Create a Workplace Conflict Resolution Policy** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv230-create-a-workplace-conflict-resolution-policy) |
+| **PRDV228: Decision-Making** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv228-decision-making) |
+| **PRDV224: Leadership and Teams** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv224-leadership-and-teams) |
+| **PRDV214: Organizational Communication** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv214-organizational-communication) |
+| **PRDV213: Group Communication** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv213-group-communication) |
+| **PRDV212: Interpersonal Communication** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv212-interpersonal-communication) |
+| **PRDV211: Foundations of Human Communication** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv211-foundations-of-human-communication) |
+| **PRDV201: Information Literacy** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv201-information-literacy) |
+| **PRDV200: Communicating with Data** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv200-communicating-with-data) |
+| **PRDV008: Preparing and Delivering Presentations** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv008-preparing-and-delivering-presentations) |
+| **COMM311: Intercultural Communication** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-comm311-intercultural-communication) |
+| **COMM101: Principles of Public Speaking** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-comm101-principles-of-public-speaking) |
+| **COMM100: Principles of Human Communication** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-comm100-principles-of-human-communication) |
+| **PRDV104: Professional Etiquette** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv104-professional-etiquette) |
+| **PRDV103: Interviewing Skills** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv103-interviewing-skills) |
+| **PRDV102: Resume Writing** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv102-resume-writing) |
+| **PRDV010: Professional Writing II: Evaluating Sources and References** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv010-professional-writing-ii-evaluating-sources-and-references) |
+| **PRDV009: Writing Grant Proposals** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv009-writing-grant-proposals) |
+| **PRDV005: Time and Stress Management** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv005-time-and-stress-management) |
+| **PRDV002: Professional Writing** | Saylor Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/saylor-academy-prdv002-professional-writing) |
+| **Business Communications** | HP LIFE | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/hp-life-business-communications) |
+| **Design Thinking** | HP LIFE | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/hp-life-design-thinking) |
+| **Effective Presentations** | HP LIFE | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/hp-life-effective-presentations) |
+| **Effective Leadership** | HP LIFE | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/hp-life-effective-leadership) |
+| **Resume Writing and Job Interviewing** | HP LIFE | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/hp-life-resume-writing-and-job-interviewing) |
+| **Agile Project Management** | HP LIFE | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/hp-life-agile-project-management) |
+| **Business Email** | HP LIFE | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/hp-life-business-email) |
+| **Professional Networking for Career Growth** | HP LIFE | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/hp-life-professional-networking-for-career-growth) |
+| **Critical Thinking in the AI Era** | HP LIFE | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/hp-life-critical-thinking-in-the-ai-era) |
+| **Strategic Planning in the AI Age** | HP LIFE | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/hp-life-strategic-planning-in-the-ai-age) |
+| **Data Storytelling Basics** | HP LIFE | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/hp-life-data-storytelling-basics) |
 | **Introduction to Industrial Robotics** | EIT Campus (Budapest University of Technology and Economics) | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/eit-campus-budapest-university-of-introduction-to-industrial-robotics) |
 | **Foundations of Cyber Security** | EIT Campus (University of Turku) | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/eit-campus-university-of-turku-foundations-of-cyber-security) |
 | **Data Processing and AI** | EIT Campus (Agri-Digital Growth) | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/eit-campus-agri-digital-growth-data-processing-and-ai) |
@@ -231,8 +233,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Calculate Rates Using ArcGIS Pro (Spatial Crash Analytics)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-calculate-rates-using-arcgis-pro-spatial-crash-analytics) |
 | **Creating a Link Chart in ArcGIS AllSource (Geospatial Graph Analysis)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-creating-a-link-chart-in-arcgis-allsource-geospatial-graph) |
 | **Dividing Parcels in a Parcel Fabric Using ArcGIS Pro** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-dividing-parcels-in-a-parcel-fabric-using-arcgis-pro) |
-| **Migrating to ArcGIS Pro (2D/3D/4D GIS Workflows)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-migrating-to-arcgis-pro-2d-3d-4d-gis-workflows) |
-| **Getting Started with Site Scan for ArcGIS (Drone Photogrammetry)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-getting-started-with-site-scan-for-arcgis-drone-photogrammetry) |
 
 <!-- OPPORTUNITIES:END -->
 
