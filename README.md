@@ -78,7 +78,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Internship** | Digital Public Goods (Oky, RapidPro & AI, UNICEF Spain) | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/internship-digital-public-goods-oky-rapidpro-ai-unicef-spain) |
 | **Digital Impact Officer** | Process Automation & AI (NO-2, UNICEF GSSC) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/digital-impact-officer-process-automation-ai-no-2-unicef-gssc) |
 | **Digital Impact Manager (P-4 ICT Lead, UNICEF Ukraine)** | UNICEF | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/digital-impact-manager-p-4-ict-lead-unicef-ukraine) |
-| **Capacity Development Platform Consultant (Moodle / PHP / Ubuntu, UNICEF)** | UNICEF | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/capacity-development-platform-consultant-moodle-php-ubuntu-unicef) |
 | **Postdoc Researcher** | Analog & Mixed-Signal IC Design (TU Delft) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/postdoc-researcher-analog-mixed-signal-ic-design-tu-delft) |
 | **Postdoc Researcher** | MBSE & Satellite Digital Twin (Python, TU Delft) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/postdoc-researcher-mbse-satellite-digital-twin-python-tu-delft) |
 | **ET Consultant** | DevOps Engineer (Azure DevOps & Containers, World Bank) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-group-et-consultant-devops-engineer-azure-devops-containers-world-bank) |
@@ -87,7 +86,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **ET Consultant** | Salesforce Architect (Multi-Org CRM, World Bank) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-group-et-consultant-salesforce-architect-multi-org-crm-world-bank) |
 | **Manara WordPress Developer (PHP / JS / REST APIs, UNRWA)** | UNRWA | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/manara-wordpress-developer-php-js-rest-apis-unrwa) |
 | **Network Engineer (P-4, IAEA Safeguards Infrastructure)** | IAEA | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/network-engineer-p-4-iaea-safeguards-infrastructure) |
-| **ET Consultant** | Global Minimum Wage Database (Python / Stata, World Bank) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/world-bank-group-et-consultant-global-minimum-wage-database-python-stata-world) |
 | **Data Scientist** | Connectivity Delivery Solutions (UNOPS / UNICEF Giga) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/unops-for-unicef-giga-data-scientist-connectivity-delivery-solutions-unops-unicef-giga) |
 | **Consultant** | Information Management System (DRM-IMS, IOM) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/iom-un-migration-consultant-information-management-system-drm-ims-iom) |
 | **Information Management & Security Expert (ISA-P3, UNIDO)** | UNIDO | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/information-management-security-expert-isa-p3-unido) |
@@ -233,6 +231,8 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Calculate Rates Using ArcGIS Pro (Spatial Crash Analytics)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-calculate-rates-using-arcgis-pro-spatial-crash-analytics) |
 | **Creating a Link Chart in ArcGIS AllSource (Geospatial Graph Analysis)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-creating-a-link-chart-in-arcgis-allsource-geospatial-graph) |
 | **Dividing Parcels in a Parcel Fabric Using ArcGIS Pro** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-dividing-parcels-in-a-parcel-fabric-using-arcgis-pro) |
+| **Migrating to ArcGIS Pro (2D/3D/4D GIS Workflows)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-migrating-to-arcgis-pro-2d-3d-4d-gis-workflows) |
+| **Getting Started with Site Scan for ArcGIS (Drone Photogrammetry)** | Esri Academy | Course | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/esri-academy-getting-started-with-site-scan-for-arcgis-drone-photogrammetry) |
 
 <!-- OPPORTUNITIES:END -->
 
