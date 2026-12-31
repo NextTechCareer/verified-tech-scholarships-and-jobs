@@ -64,7 +64,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Senior Digital Impact Associate** | Automation & APIs (G-7, UNICEF GSSC) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/senior-digital-impact-associate-automation-apis-g-7-unicef-gssc) |
 | **Digital Impact Associate** | Identity & Access Management (G-6, UNICEF GSSC) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/digital-impact-associate-identity-access-management-g-6-unicef-gssc) |
 | **Internship** | Digital Public Goods (Oky, RapidPro & AI, UNICEF Spain) | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/internship-digital-public-goods-oky-rapidpro-ai-unicef-spain) |
-| **Digital Impact Officer** | Process Automation & AI (NO-2, UNICEF GSSC) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/digital-impact-officer-process-automation-ai-no-2-unicef-gssc) |
 | **Digital Impact Manager (P-4 ICT Lead, UNICEF Ukraine)** | UNICEF | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/digital-impact-manager-p-4-ict-lead-unicef-ukraine) |
 | **Postdoc Researcher** | Analog & Mixed-Signal IC Design (TU Delft) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/postdoc-researcher-analog-mixed-signal-ic-design-tu-delft) |
 | **Postdoc Researcher** | MBSE & Satellite Digital Twin (Python, TU Delft) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/postdoc-researcher-mbse-satellite-digital-twin-python-tu-delft) |
@@ -137,6 +136,7 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Software Engineer II** | Kibana Platform Security (Spain) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-spain) |
 | **Backend Software Engineer** | Response Ops (Portugal) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-backend-software-engineer-response-ops-portugal) |
 | **Software Engineer II** | Kibana Platform Security (Portugal) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-portugal) |
+| **Manager, Engineering** | Atlas Search (Dublin) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-engineering-atlas-search-dublin) |
 
 ### 📜 Free Tech Trainings & Certification Vouchers
 
