@@ -57,7 +57,6 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Data Specialist** | Governance Data Analyst (P-4, UNICEF OED) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/data-specialist-governance-data-analyst-p-4-unicef-oed) |
 | **Digital Impact Specialist** | Technology for Development & AI (P-3, UNICEF Viet Nam) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/digital-impact-specialist-technology-for-development-ai-p-3-unicef-viet-nam) |
 | **Internship** | AI & Software Product Assurance (ESA ESTEC) | Internship | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-space-agency-esa-internship-ai-software-product-assurance-esa-estec) |
-| **IT Platform Manager (Enterprise Architecture & IT Infra, ESA)** | European Space Agency (ESA) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-space-agency-esa-it-platform-manager-enterprise-architecture-it-infra-esa) |
 | **Lead System Security Engineer (Hellas 2.0 / Quantum-Resistant Crypto, ESA)** | European Space Agency (ESA) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-space-agency-esa-lead-system-security-engineer-hellas-2-0-quantum-resistant-crypto) |
 | **Software Product Assurance Engineer (ESA ESTEC)** | European Space Agency (ESA) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-space-agency-esa-software-product-assurance-engineer-esa-estec) |
 | **Earth Observation Applications Specialist (Copernicus & AI, ESA)** | European Space Agency (ESA) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/european-space-agency-esa-earth-observation-applications-specialist-copernicus-ai-esa) |
@@ -137,6 +136,7 @@ Powered by [NextTechCareer](https://nexttechcareer.com) — indexing global STEM
 | **Backend Software Engineer** | Response Ops (Portugal) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-backend-software-engineer-response-ops-portugal) |
 | **Software Engineer II** | Kibana Platform Security (Portugal) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/elastic-software-engineer-ii-kibana-platform-security-portugal) |
 | **Manager, Engineering** | Atlas Search (Dublin) | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/mongodb-manager-engineering-atlas-search-dublin) |
+| **IT Helpdesk Specialist II** | Pinterest | Job | [Apply on NextTechCareer ↗](https://nexttechcareer.com/opportunities/pinterest-it-helpdesk-specialist-ii) |
 
 ### 📜 Free Tech Trainings & Certification Vouchers
 
